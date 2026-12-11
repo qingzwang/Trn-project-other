@@ -1,0 +1,92 @@
+{
+ "args": {
+  "backend": "nki",
+  "cores": "20-23",
+  "data": "$HOME/data_240p/vae/240p",
+  "limit": 0,
+  "batch": 1,
+  "tail": 6,
+  "mode": "both",
+  "decoders": 8,
+  "seed": 5,
+  "no_tiling": true,
+  "serial": false,
+  "then_serial": false,
+  "out": "$HOME/logs/node240_fullframe/card5.json",
+  "save_latents": "",
+  "tile_filter": "",
+  "shard": "",
+  "start_at": 1796461974.2336729
+ },
+ "warmup_s": 1606.2869033813477,
+ "results": [
+  {
+   "mode": "device",
+   "t_start": 1796461974.2647407,
+   "t_end": 1796462302.269854,
+   "wall_s": 328.005113363266,
+   "clips": 500,
+   "video_s": 6081.083333333333,
+   "tile_chunks": 8938,
+   "device_calls": 8938,
+   "video_s_per_s": 18.539599187889877,
+   "clips_per_s": 1.5243664797574346,
+   "tile_chunks_per_s": 27.249575192143897,
+   "latent_frames": 43190,
+   "decode_all_s": 100.84773755073547,
+   "serial": false,
+   "clip_latency_s": {
+    "mean": 26.2535699095726,
+    "p50": 16.325085639953613,
+    "p90": 57.44315466880799,
+    "max": 68.6036217212677,
+    "mean_clip_video_s": 12.162166666666668
+   }
+  },
+  {
+   "mode": "e2e",
+   "t_start": 1796462307.2600844,
+   "t_end": 1796462634.5537643,
+   "wall_s": 327.29367995262146,
+   "clips": 500,
+   "video_s": 6081.083333333333,
+   "tile_chunks": 8938,
+   "device_calls": 8938,
+   "video_s_per_s": 18.57989843926599,
+   "clips_per_s": 1.5276799725322507,
+   "tile_chunks_per_s": 27.308807188986513,
+   "latent_frames": 43190,
+   "decode_all_s": null,
+   "serial": false,
+   "clip_latency_s": {
+    "mean": 25.26007049322128,
+    "p50": 23.625024914741516,
+    "p90": 47.28566579818726,
+    "max": 55.25561499595642,
+    "mean_clip_video_s": 12.162166666666666
+   }
+  }
+ ],
+ "per_core": [
+  [
+   20,
+   650.4,
+   0.74
+  ],
+  [
+   21,
+   649.9,
+   0.73
+  ],
+  [
+   22,
+   651.0,
+   0.7
+  ],
+  [
+   23,
+   650.6,
+   0.73
+  ]
+ ]
+}

@@ -1,0 +1,10 @@
+NODE pure device encode (decode excluded): cards=16 clips=8000 video_s=97297
+NODE   sum of per-card rates: 293.9 video-s/s/node | 24.17 clips/s/node | per card mean 18.37 video-s/s, 1.510 clips/s
+NODE   all 16 cards running together from 0.0s to 326.1s of 338.0s (overlap 96%)
+NODE   per-card video-s/s: 18.26 18.38 18.20 18.34 18.28 18.10 18.53 18.34 18.54 18.37 18.65 18.54 17.99 18.61 18.18 18.61
+NODE end-to-end (incl. CPU video decode): cards=16 clips=8000 video_s=97297
+NODE   sum of per-card rates: 291.1 video-s/s/node | 23.93 clips/s/node | per card mean 18.19 video-s/s, 1.496 clips/s
+NODE   all 16 cards running together from 16.8s to 330.2s of 362.9s (overlap 86%)
+NODE   per-card video-s/s: 18.11 18.29 17.97 18.22 18.27 17.65 18.52 18.31 18.13 18.19 18.42 18.58 17.57 18.32 18.17 18.36
+NODE warm-up s per card: 1653 1631 1626 1641 1649 1642 1648 1628 1642 1645 1639 1606 1636 1617 1633 1636
+NODE peak device memory GB per core: 0.70 0.70 0.70 0.73 0.70 0.70 0.70 0.73 0.70 0.73 0.70 0.73 0.73 0.70 0.70 0.73 0.73 0.70 0.73 0.73 0.70 0.70 0.70 0.73 0.70 0.73 0.73 0.73 0.73 0.73 0.73 0.70 0.73 0.70 0.70 0.73 0.73 0.70 0.73 0.73 0.73 0.70 0.73 0.73 0.74 0.73 0.70 0.73 0.70 0.70 0.73 0.73 0.73 0.73 0.70 0.70 0.73 0.70 0.73 0.70 0.73 0.73 0.70 0.70

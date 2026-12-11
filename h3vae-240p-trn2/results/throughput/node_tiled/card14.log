@@ -1,0 +1,267 @@
+[bench] 500 clips, 6081.1 video-s, 19242 tile-chunks, shapes=[(5, 224, 256), (5, 240, 256), (5, 256, 224), (5, 256, 240), (5, 256, 256), (17, 224, 256), (17, 240, 256), (17, 256, 224), (17, 256, 240), (17, 256, 256)], cores=[56, 57, 58, 59], batch=1
+/source-repos/aws_neuronx_venv_torch_neuronx_2_14_0/torch-neuronx/torch_neuronx/nki_kernel.py:85: UserWarning: NKI_ENABLE_TRACE_CACHE=1: the NKI kernel compile cache is persisted across processes. The caching process may not capture all kernel environment dependencies or non-argument values and can yield stale cache hits; see the torch-neuronx environment variables documentation for details. Set NKI_ENABLE_TRACE_CACHE=0 to disable.
+  _warn_trace_cache_once()
+/source-repos/aws_neuronx_venv_torch_neuronx_2_14_0/torch-neuronx/torch_neuronx/nki_kernel.py:85: UserWarning: NKI_ENABLE_TRACE_CACHE=1: the NKI kernel compile cache is persisted across processes. The caching process may not capture all kernel environment dependencies or non-argument values and can yield stale cache hits; see the torch-neuronx environment variables documentation for details. Set NKI_ENABLE_TRACE_CACHE=0 to disable.
+  _warn_trace_cache_once()
+/source-repos/aws_neuronx_venv_torch_neuronx_2_14_0/torch-neuronx/torch_neuronx/nki_kernel.py:85: UserWarning: NKI_ENABLE_TRACE_CACHE=1: the NKI kernel compile cache is persisted across processes. The caching process may not capture all kernel environment dependencies or non-argument values and can yield stale cache hits; see the torch-neuronx environment variables documentation for details. Set NKI_ENABLE_TRACE_CACHE=0 to disable.
+  _warn_trace_cache_once()
+/source-repos/aws_neuronx_venv_torch_neuronx_2_14_0/torch-neuronx/torch_neuronx/nki_kernel.py:85: UserWarning: NKI_ENABLE_TRACE_CACHE=1: the NKI kernel compile cache is persisted across processes. The caching process may not capture all kernel environment dependencies or non-argument values and can yield stale cache hits; see the torch-neuronx environment variables documentation for details. Set NKI_ENABLE_TRACE_CACHE=0 to disable.
+  _warn_trace_cache_once()
+[bench] warm-up (compile/load NEFFs, excluded from throughput): 74.9s
+[wprog] core 57 +  226s  72.2 ms per 17-frame tile-chunk (1 calls) | 17x240x256:72ms/1
+[wsplit] core 57 +  226s per call: h2d 20.2 ms, launch 43570.6 ms, wait+d2h 11654.9 ms
+[wprog] core 58 +  220s  77.0 ms per 17-frame tile-chunk (1 calls) | 17x240x256:77ms/1
+[wsplit] core 58 +  220s per call: h2d 19.6 ms, launch 38901.3 ms, wait+d2h 11317.2 ms
+[wprog] core 56 +  220s  72.6 ms per 17-frame tile-chunk (1 calls) | 17x240x256:73ms/1
+[wsplit] core 56 +  220s per call: h2d 18.5 ms, launch 39121.9 ms, wait+d2h 11631.1 ms
+[wprog] core 59 +  220s  76.2 ms per 17-frame tile-chunk (1 calls) | 17x240x256:76ms/1
+[wsplit] core 59 +  220s per call: h2d 18.9 ms, launch 38999.8 ms, wait+d2h 11626.6 ms
+[wprog] core 57 +  256s  76.4 ms per 17-frame tile-chunk (386 calls) | 5x224x256:23ms/5 5x240x256:24ms/7 5x256x224:23ms/1 5x256x240:24ms/3 5x256x256:25ms/5 17x224x256:73ms/77 17x240x256:77ms/104 17x256x224:72ms/51 17x256x240:76ms/55 17x256x256:81ms/99
+[wsplit] core 57 +  256s per call: h2d 1.4 ms, launch 1.0 ms, wait+d2h 71.2 ms
+[wprog] core 59 +  250s  76.2 ms per 17-frame tile-chunk (385 calls) | 5x224x256:22ms/6 5x240x256:23ms/7 5x256x224:23ms/4 5x256x240:24ms/3 5x256x256:24ms/8 17x224x256:73ms/77 17x240x256:77ms/103 17x256x224:71ms/52 17x256x240:76ms/56 17x256x256:81ms/97
+[wsplit] core 59 +  250s per call: h2d 1.4 ms, launch 0.9 ms, wait+d2h 70.3 ms
+[wprog] core 58 +  250s  76.5 ms per 17-frame tile-chunk (386 calls) | 5x224x256:23ms/6 5x240x256:23ms/5 5x256x224:24ms/1 5x256x256:25ms/8 17x224x256:73ms/76 17x240x256:77ms/104 17x256x224:72ms/52 17x256x240:76ms/57 17x256x256:81ms/97
+[wsplit] core 58 +  250s per call: h2d 1.4 ms, launch 1.1 ms, wait+d2h 71.4 ms
+[wprog] core 56 +  250s  76.6 ms per 17-frame tile-chunk (384 calls) | 5x224x256:23ms/5 5x240x256:24ms/7 5x256x224:23ms/4 5x256x240:25ms/6 5x256x256:26ms/5 17x224x256:73ms/76 17x240x256:77ms/103 17x256x224:72ms/51 17x256x240:77ms/54 17x256x256:81ms/100
+[wsplit] core 56 +  250s per call: h2d 1.4 ms, launch 1.0 ms, wait+d2h 70.6 ms
+[prog] device t=    30s done=436 tile-chunks, last 30s: 14.4 tile-chunks/s
+[wprog] core 57 +  286s  77.4 ms per 17-frame tile-chunk (380 calls) | 5x224x256:22ms/4 5x240x256:24ms/11 5x256x224:23ms/4 5x256x240:24ms/1 5x256x256:25ms/5 17x224x256:72ms/60 17x240x256:79ms/121 17x256x224:73ms/58 17x256x240:78ms/57 17x256x256:82ms/84
+[wsplit] core 57 +  286s per call: h2d 1.4 ms, launch 1.0 ms, wait+d2h 71.6 ms
+[wprog] core 59 +  280s  77.1 ms per 17-frame tile-chunk (383 calls) | 5x224x256:22ms/2 5x240x256:24ms/7 5x256x224:23ms/4 5x256x240:24ms/3 5x256x256:25ms/4 17x224x256:72ms/60 17x240x256:78ms/123 17x256x224:73ms/59 17x256x240:78ms/55 17x256x256:81ms/86
+[wsplit] core 59 +  280s per call: h2d 1.3 ms, launch 0.9 ms, wait+d2h 72.2 ms
+[wprog] core 58 +  280s  77.4 ms per 17-frame tile-chunk (380 calls) | 5x224x256:23ms/2 5x240x256:24ms/10 5x256x224:23ms/4 5x256x240:25ms/4 5x256x256:25ms/6 17x224x256:72ms/62 17x240x256:79ms/120 17x256x224:73ms/57 17x256x240:78ms/55 17x256x256:82ms/86
+[wsplit] core 58 +  280s per call: h2d 1.4 ms, launch 1.0 ms, wait+d2h 71.5 ms
+[wprog] core 56 +  280s  77.5 ms per 17-frame tile-chunk (381 calls) | 5x224x256:23ms/2 5x240x256:24ms/6 5x256x224:24ms/4 5x256x240:25ms/2 5x256x256:25ms/5 17x224x256:72ms/60 17x240x256:79ms/124 17x256x224:73ms/58 17x256x240:79ms/55 17x256x256:82ms/84
+[wsplit] core 56 +  280s per call: h2d 1.4 ms, launch 1.0 ms, wait+d2h 72.5 ms
+[prog] device t=    62s done=706 tile-chunks, last 31s: 8.6 tile-chunks/s
+[wprog] core 57 +  316s  76.4 ms per 17-frame tile-chunk (385 calls) | 5x224x256:22ms/3 5x240x256:24ms/9 5x256x224:23ms/1 5x256x240:25ms/3 5x256x256:25ms/9 17x224x256:72ms/91 17x240x256:77ms/143 17x256x224:71ms/17 17x256x240:76ms/48 17x256x256:80ms/86
+[wsplit] core 57 +  316s per call: h2d 1.4 ms, launch 1.0 ms, wait+d2h 70.7 ms
+[wprog] core 59 +  310s  76.1 ms per 17-frame tile-chunk (387 calls) | 5x224x256:22ms/6 5x240x256:23ms/10 5x256x224:22ms/2 5x256x240:24ms/3 5x256x256:25ms/4 17x224x256:72ms/90 17x240x256:77ms/145 17x256x224:70ms/16 17x256x240:76ms/48 17x256x256:80ms/88
+[wsplit] core 59 +  310s per call: h2d 1.3 ms, launch 0.9 ms, wait+d2h 70.7 ms
+[wprog] core 56 +  310s  76.6 ms per 17-frame tile-chunk (385 calls) | 5x224x256:23ms/3 5x240x256:24ms/5 5x256x224:23ms/1 5x256x240:24ms/4 5x256x256:25ms/8 17x224x256:72ms/91 17x240x256:78ms/146 17x256x224:71ms/16 17x256x240:76ms/47 17x256x256:81ms/85
+[wsplit] core 56 +  310s per call: h2d 1.4 ms, launch 1.0 ms, wait+d2h 71.3 ms
+[wprog] core 58 +  310s  76.4 ms per 17-frame tile-chunk (387 calls) | 5x224x256:22ms/6 5x240x256:23ms/6 5x256x240:24ms/2 5x256x256:25ms/5 17x224x256:72ms/88 17x240x256:77ms/145 17x256x224:71ms/17 17x256x240:76ms/49 17x256x256:80ms/88
+[wsplit] core 58 +  310s per call: h2d 1.3 ms, launch 1.0 ms, wait+d2h 71.5 ms
+[prog] device t=    93s done=1407 tile-chunks, last 31s: 22.7 tile-chunks/s
+[wprog] core 57 +  346s  80.6 ms per 17-frame tile-chunk (366 calls) | 5x224x256:24ms/4 5x240x256:24ms/7 5x256x224:23ms/2 5x256x240:25ms/4 5x256x256:25ms/3 17x224x256:80ms/57 17x240x256:82ms/165 17x256x224:72ms/36 17x256x240:80ms/39 17x256x256:83ms/69
+[wsplit] core 57 +  346s per call: h2d 1.3 ms, launch 1.0 ms, wait+d2h 75.3 ms
+[wprog] core 59 +  340s  80.5 ms per 17-frame tile-chunk (366 calls) | 5x224x256:24ms/4 5x240x256:24ms/7 5x256x224:22ms/1 5x256x240:25ms/6 5x256x256:25ms/3 17x224x256:80ms/57 17x240x256:82ms/165 17x256x224:72ms/37 17x256x240:80ms/39 17x256x256:83ms/68
+[wsplit] core 59 +  340s per call: h2d 1.3 ms, launch 0.9 ms, wait+d2h 75.2 ms
+[wprog] core 56 +  340s  80.8 ms per 17-frame tile-chunk (365 calls) | 5x224x256:24ms/2 5x240x256:25ms/10 5x256x224:23ms/3 5x256x240:25ms/2 5x256x256:25ms/3 17x224x256:80ms/60 17x240x256:82ms/161 17x256x224:72ms/35 17x256x240:80ms/41 17x256x256:84ms/68
+[wsplit] core 56 +  340s per call: h2d 1.3 ms, launch 1.0 ms, wait+d2h 75.4 ms
+[wprog] core 58 +  340s  80.5 ms per 17-frame tile-chunk (365 calls) | 5x224x256:24ms/2 5x240x256:25ms/10 5x256x224:23ms/2 5x256x240:25ms/4 5x256x256:25ms/7 17x224x256:80ms/60 17x240x256:82ms/162 17x256x224:71ms/36 17x256x240:80ms/41 17x256x256:83ms/66
+[wsplit] core 58 +  340s per call: h2d 1.3 ms, launch 0.9 ms, wait+d2h 74.6 ms
+[prog] device t=   123s done=1721 tile-chunks, last 30s: 10.3 tile-chunks/s
+[wprog] core 57 +  376s  85.5 ms per 17-frame tile-chunk (344 calls) | 5x224x256:25ms/6 5x240x256:26ms/4 5x256x224:24ms/3 5x256x240:25ms/3 5x256x256:26ms/7 17x224x256:83ms/68 17x240x256:89ms/68 17x256x224:78ms/38 17x256x240:83ms/48 17x256x256:88ms/122
+[wsplit] core 57 +  376s per call: h2d 1.3 ms, launch 1.1 ms, wait+d2h 79.3 ms
+[wprog] core 56 +  370s  85.2 ms per 17-frame tile-chunk (348 calls) | 5x224x256:25ms/1 5x240x256:28ms/1 5x256x224:24ms/3 5x256x240:25ms/2 5x256x256:27ms/5 17x224x256:82ms/71 17x240x256:89ms/69 17x256x224:78ms/37 17x256x240:83ms/48 17x256x256:88ms/123
+[wsplit] core 56 +  370s per call: h2d 1.3 ms, launch 0.9 ms, wait+d2h 81.0 ms
+[wprog] core 58 +  370s  85.3 ms per 17-frame tile-chunk (346 calls) | 5x224x256:25ms/4 5x240x256:26ms/3 5x256x224:24ms/1 5x256x240:26ms/2 5x256x256:26ms/9 17x224x256:83ms/69 17x240x256:89ms/68 17x256x224:78ms/38 17x256x240:83ms/50 17x256x256:88ms/121
+[wsplit] core 58 +  370s per call: h2d 1.3 ms, launch 1.0 ms, wait+d2h 79.8 ms
+[wprog] core 59 +  370s  85.3 ms per 17-frame tile-chunk (346 calls) | 5x224x256:26ms/1 5x240x256:26ms/4 5x256x224:24ms/3 5x256x240:25ms/5 5x256x256:26ms/7 17x224x256:82ms/70 17x240x256:89ms/68 17x256x224:78ms/37 17x256x240:83ms/48 17x256x256:88ms/123
+[wsplit] core 59 +  370s per call: h2d 1.3 ms, launch 0.9 ms, wait+d2h 79.7 ms
+[prog] device t=   154s done=1954 tile-chunks, last 31s: 7.5 tile-chunks/s
+[wprog] core 57 +  406s  90.7 ms per 17-frame tile-chunk (326 calls) | 5x240x256:27ms/7 5x256x224:25ms/1 5x256x240:26ms/1 5x256x256:27ms/7 17x224x256:87ms/11 17x240x256:92ms/154 17x256x224:82ms/22 17x256x240:87ms/14 17x256x256:91ms/125
+[wsplit] core 57 +  406s per call: h2d 1.3 ms, launch 1.0 ms, wait+d2h 85.3 ms
+[wprog] core 58 +  400s  90.6 ms per 17-frame tile-chunk (326 calls) | 5x224x256:26ms/1 5x240x256:27ms/7 5x256x224:24ms/1 5x256x240:26ms/2 5x256x256:27ms/6 17x224x256:86ms/10 17x240x256:92ms/156 17x256x224:82ms/22 17x256x240:87ms/14 17x256x256:91ms/124
+[wsplit] core 58 +  400s per call: h2d 1.4 ms, launch 0.9 ms, wait+d2h 85.1 ms
+[wprog] core 56 +  400s  90.8 ms per 17-frame tile-chunk (327 calls) | 5x224x256:26ms/1 5x240x256:27ms/5 5x256x240:27ms/1 5x256x256:28ms/4 17x224x256:86ms/11 17x240x256:92ms/154 17x256x224:82ms/22 17x256x240:87ms/15 17x256x256:92ms/125
+[wsplit] core 56 +  400s per call: h2d 1.4 ms, launch 1.0 ms, wait+d2h 86.3 ms
+[wprog] core 59 +  400s  90.5 ms per 17-frame tile-chunk (325 calls) | 5x224x256:26ms/2 5x240x256:27ms/9 5x256x224:25ms/2 5x256x240:27ms/2 5x256x256:27ms/7 17x224x256:86ms/10 17x240x256:92ms/155 17x256x224:82ms/22 17x256x240:87ms/14 17x256x256:91ms/124
+[wsplit] core 59 +  400s per call: h2d 1.3 ms, launch 0.8 ms, wait+d2h 84.2 ms
+[prog] device t=   184s done=2272 tile-chunks, last 30s: 10.5 tile-chunks/s
+[wprog] core 57 +  436s  91.3 ms per 17-frame tile-chunk (324 calls) | 5x224x256:27ms/2 5x240x256:28ms/3 5x256x224:26ms/1 5x256x240:27ms/3 5x256x256:28ms/7 17x224x256:88ms/54 17x240x256:94ms/66 17x256x224:83ms/35 17x256x240:89ms/43 17x256x256:94ms/126
+[wsplit] core 57 +  436s per call: h2d 1.4 ms, launch 1.0 ms, wait+d2h 85.8 ms
+[wprog] core 56 +  430s  91.3 ms per 17-frame tile-chunk (322 calls) | 5x224x256:26ms/4 5x240x256:28ms/3 5x256x224:25ms/3 5x256x240:27ms/4 5x256x256:28ms/7 17x224x256:88ms/52 17x240x256:94ms/67 17x256x224:83ms/34 17x256x240:89ms/41 17x256x256:94ms/128
+[wsplit] core 56 +  430s per call: h2d 1.3 ms, launch 0.9 ms, wait+d2h 85.1 ms
+[wprog] core 58 +  431s  91.1 ms per 17-frame tile-chunk (323 calls) | 5x224x256:26ms/3 5x240x256:28ms/6 5x256x224:25ms/2 5x256x240:27ms/2 5x256x256:28ms/9 17x224x256:88ms/54 17x240x256:94ms/64 17x256x224:83ms/35 17x256x240:88ms/44 17x256x256:94ms/126
+[wsplit] core 58 +  431s per call: h2d 1.4 ms, launch 0.9 ms, wait+d2h 84.7 ms
+[wprog] core 59 +  430s  91.2 ms per 17-frame tile-chunk (322 calls) | 5x224x256:26ms/5 5x240x256:28ms/6 5x256x224:25ms/2 5x256x240:26ms/3 5x256x256:28ms/9 17x224x256:88ms/52 17x240x256:94ms/65 17x256x224:83ms/34 17x256x240:88ms/43 17x256x256:94ms/128
+[wsplit] core 59 +  430s per call: h2d 1.3 ms, launch 0.9 ms, wait+d2h 84.2 ms
+[prog] device t=   215s done=2794 tile-chunks, last 30s: 17.2 tile-chunks/s
+[wprog] core 57 +  466s  93.2 ms per 17-frame tile-chunk (316 calls) | 5x224x256:27ms/1 5x240x256:28ms/8 5x256x224:25ms/2 5x256x240:27ms/3 5x256x256:28ms/8 17x224x256:89ms/23 17x240x256:94ms/127 17x256x224:84ms/10 17x256x240:90ms/38 17x256x256:95ms/118
+[wsplit] core 57 +  466s per call: h2d 1.4 ms, launch 0.9 ms, wait+d2h 86.6 ms
+[wprog] core 58 +  461s  93.2 ms per 17-frame tile-chunk (315 calls) | 5x224x256:26ms/3 5x240x256:28ms/10 5x256x240:27ms/2 5x256x256:28ms/8 17x224x256:89ms/22 17x240x256:94ms/127 17x256x224:84ms/11 17x256x240:89ms/38 17x256x256:95ms/117
+[wsplit] core 58 +  461s per call: h2d 1.3 ms, launch 0.9 ms, wait+d2h 86.4 ms
+[wprog] core 56 +  460s  93.3 ms per 17-frame tile-chunk (316 calls) | 5x224x256:26ms/2 5x240x256:27ms/8 5x256x224:25ms/1 5x256x240:27ms/2 5x256x256:28ms/6 17x224x256:89ms/22 17x240x256:94ms/127 17x256x224:84ms/10 17x256x240:89ms/39 17x256x256:95ms/118
+[wsplit] core 56 +  460s per call: h2d 1.4 ms, launch 0.9 ms, wait+d2h 87.2 ms
+[wprog] core 59 +  460s  93.2 ms per 17-frame tile-chunk (318 calls) | 5x240x256:27ms/4 5x256x224:26ms/1 5x256x240:27ms/3 5x256x256:28ms/6 17x224x256:88ms/23 17x240x256:94ms/127 17x256x224:84ms/11 17x256x240:89ms/37 17x256x256:95ms/120
+[wsplit] core 59 +  460s per call: h2d 1.4 ms, launch 0.8 ms, wait+d2h 88.1 ms
+[prog] device t=   245s done=3076 tile-chunks, last 30s: 9.3 tile-chunks/s
+[wprog] core 57 +  496s  92.4 ms per 17-frame tile-chunk (318 calls) | 5x224x256:27ms/4 5x240x256:28ms/11 5x256x224:26ms/2 5x256x240:27ms/1 5x256x256:28ms/5 17x224x256:89ms/58 17x240x256:95ms/103 17x256x224:84ms/29 17x256x240:89ms/25 17x256x256:95ms/103
+[wsplit] core 57 +  496s per call: h2d 1.3 ms, launch 0.9 ms, wait+d2h 85.6 ms
+[wprog] core 58 +  491s  92.2 ms per 17-frame tile-chunk (321 calls) | 5x224x256:26ms/3 5x240x256:27ms/3 5x256x224:25ms/3 5x256x240:27ms/2 5x256x256:28ms/5 17x224x256:89ms/59 17x240x256:94ms/106 17x256x224:84ms/28 17x256x240:89ms/25 17x256x256:95ms/103
+[wsplit] core 58 +  491s per call: h2d 1.2 ms, launch 0.9 ms, wait+d2h 86.9 ms
+[wprog] core 56 +  490s  92.4 ms per 17-frame tile-chunk (319 calls) | 5x224x256:26ms/3 5x240x256:27ms/7 5x256x224:25ms/1 5x256x240:28ms/2 5x256x256:28ms/6 17x224x256:89ms/58 17x240x256:95ms/105 17x256x224:84ms/29 17x256x240:89ms/25 17x256x256:95ms/102
+[wsplit] core 56 +  490s per call: h2d 1.4 ms, launch 0.9 ms, wait+d2h 86.4 ms
+[wprog] core 59 +  490s  92.0 ms per 17-frame tile-chunk (321 calls) | 5x224x256:26ms/4 5x240x256:27ms/5 5x256x224:25ms/2 5x256x240:26ms/3 5x256x256:28ms/4 17x224x256:89ms/59 17x240x256:94ms/106 17x256x224:83ms/28 17x256x240:89ms/25 17x256x256:95ms/103
+[wsplit] core 59 +  490s per call: h2d 1.2 ms, launch 0.8 ms, wait+d2h 86.5 ms
+[prog] device t=   275s done=3441 tile-chunks, last 30s: 12.1 tile-chunks/s
+[wprog] core 57 +  526s  92.2 ms per 17-frame tile-chunk (321 calls) | 5x224x256:26ms/1 5x240x256:28ms/4 5x256x224:25ms/3 5x256x240:27ms/2 5x256x256:28ms/6 17x224x256:88ms/19 17x240x256:94ms/110 17x256x224:84ms/8 17x256x240:89ms/79 17x256x256:94ms/105
+[wsplit] core 57 +  526s per call: h2d 1.3 ms, launch 0.9 ms, wait+d2h 86.8 ms
+[wprog] core 58 +  521s  92.1 ms per 17-frame tile-chunk (321 calls) | 5x224x256:26ms/3 5x240x256:27ms/6 5x256x224:25ms/2 5x256x240:26ms/4 5x256x256:28ms/3 17x224x256:88ms/19 17x240x256:94ms/110 17x256x224:83ms/9 17x256x240:89ms/76 17x256x256:94ms/107
+[wsplit] core 58 +  521s per call: h2d 1.4 ms, launch 0.9 ms, wait+d2h 86.3 ms
+[wprog] core 56 +  520s  92.2 ms per 17-frame tile-chunk (320 calls) | 5x224x256:26ms/2 5x240x256:27ms/9 5x256x240:27ms/4 5x256x256:28ms/4 17x224x256:88ms/19 17x240x256:94ms/109 17x256x224:83ms/9 17x256x240:89ms/76 17x256x256:94ms/107
+[wsplit] core 56 +  520s per call: h2d 1.3 ms, launch 0.9 ms, wait+d2h 86.3 ms
+[wprog] core 59 +  520s  92.1 ms per 17-frame tile-chunk (319 calls) | 5x240x256:27ms/9 5x256x224:25ms/1 5x256x240:26ms/4 5x256x256:28ms/8 17x224x256:88ms/19 17x240x256:94ms/109 17x256x224:83ms/8 17x256x240:89ms/77 17x256x256:94ms/106
+[wsplit] core 59 +  520s per call: h2d 1.3 ms, launch 0.9 ms, wait+d2h 85.6 ms
+[prog] device t=   305s done=3588 tile-chunks, last 30s: 4.8 tile-chunks/s
+[wprog] core 57 +  556s  91.3 ms per 17-frame tile-chunk (320 calls) | 5x224x256:27ms/5 5x240x256:28ms/6 5x256x224:26ms/4 5x256x240:27ms/3 5x256x256:28ms/10 17x224x256:88ms/54 17x240x256:94ms/83 17x256x224:83ms/29 17x256x240:89ms/52 17x256x256:94ms/102
+[wsplit] core 57 +  556s per call: h2d 1.3 ms, launch 1.0 ms, wait+d2h 83.7 ms
+[wprog] core 56 +  550s  90.9 ms per 17-frame tile-chunk (324 calls) | 5x224x256:26ms/3 5x240x256:27ms/4 5x256x224:25ms/2 5x256x240:27ms/3 5x256x256:28ms/8 17x224x256:88ms/55 17x240x256:94ms/84 17x256x224:83ms/30 17x256x240:88ms/53 17x256x256:94ms/102
+[wsplit] core 56 +  550s per call: h2d 1.3 ms, launch 0.8 ms, wait+d2h 85.1 ms
+[wprog] core 58 +  551s  90.9 ms per 17-frame tile-chunk (325 calls) | 5x224x256:26ms/2 5x240x256:27ms/6 5x256x224:25ms/2 5x256x240:26ms/3 5x256x256:28ms/6 17x224x256:88ms/56 17x240x256:94ms/84 17x256x224:83ms/31 17x256x240:88ms/52 17x256x256:94ms/102
+[wsplit] core 58 +  551s per call: h2d 1.3 ms, launch 0.9 ms, wait+d2h 85.1 ms
+[wprog] core 59 +  550s  91.0 ms per 17-frame tile-chunk (323 calls) | 5x224x256:26ms/2 5x240x256:27ms/5 5x256x224:25ms/4 5x256x240:26ms/3 5x256x256:28ms/7 17x224x256:88ms/55 17x240x256:94ms/86 17x256x224:83ms/30 17x256x240:88ms/51 17x256x256:94ms/101
+[wsplit] core 59 +  550s per call: h2d 1.3 ms, launch 0.9 ms, wait+d2h 84.8 ms
+[prog] device t=   337s done=4054 tile-chunks, last 32s: 14.7 tile-chunks/s
+[wprog] core 57 +  586s  90.6 ms per 17-frame tile-chunk (328 calls) | 5x224x256:26ms/2 5x240x256:28ms/2 5x256x224:25ms/1 5x256x240:27ms/3 5x256x256:28ms/4 17x224x256:88ms/100 17x240x256:94ms/56 17x256x224:83ms/8 17x256x240:89ms/85 17x256x256:94ms/79
+[wsplit] core 57 +  586s per call: h2d 1.3 ms, launch 1.0 ms, wait+d2h 86.0 ms
+[wprog] core 58 +  581s  90.4 ms per 17-frame tile-chunk (326 calls) | 5x224x256:26ms/5 5x240x256:28ms/6 5x256x224:25ms/1 5x256x240:27ms/5 5x256x256:28ms/3 17x224x256:88ms/101 17x240x256:94ms/54 17x256x224:83ms/8 17x256x240:89ms/84 17x256x256:94ms/79
+[wsplit] core 58 +  581s per call: h2d 1.3 ms, launch 0.9 ms, wait+d2h 84.4 ms
+[wprog] core 59 +  580s  90.4 ms per 17-frame tile-chunk (327 calls) | 5x224x256:26ms/6 5x240x256:27ms/5 5x256x240:26ms/1 5x256x256:28ms/3 17x224x256:88ms/100 17x240x256:94ms/53 17x256x224:83ms/9 17x256x240:89ms/86 17x256x256:94ms/79
+[wsplit] core 59 +  580s per call: h2d 1.3 ms, launch 0.9 ms, wait+d2h 85.3 ms
+[wprog] core 56 +  580s  90.5 ms per 17-frame tile-chunk (327 calls) | 5x224x256:26ms/3 5x240x256:28ms/4 5x256x240:26ms/5 5x256x256:28ms/4 17x224x256:88ms/102 17x240x256:94ms/54 17x256x224:83ms/9 17x256x240:89ms/83 17x256x256:94ms/79
+[wsplit] core 56 +  580s per call: h2d 1.3 ms, launch 0.9 ms, wait+d2h 85.2 ms
+[prog] device t=   368s done=4270 tile-chunks, last 31s: 7.0 tile-chunks/s
+[wprog] core 57 +  616s  91.6 ms per 17-frame tile-chunk (321 calls) | 5x224x256:26ms/5 5x240x256:28ms/7 5x256x224:25ms/1 5x256x240:27ms/5 5x256x256:28ms/5 17x224x256:88ms/29 17x240x256:93ms/105 17x256x224:83ms/6 17x256x240:88ms/88 17x256x256:94ms/93
+[wsplit] core 57 +  616s per call: h2d 1.4 ms, launch 1.0 ms, wait+d2h 84.8 ms
+[wprog] core 56 +  610s  91.4 ms per 17-frame tile-chunk (322 calls) | 5x224x256:26ms/1 5x240x256:27ms/9 5x256x240:27ms/5 5x256x256:28ms/5 17x224x256:88ms/31 17x240x256:93ms/104 17x256x224:82ms/6 17x256x240:88ms/88 17x256x256:94ms/93
+[wsplit] core 56 +  610s per call: h2d 1.4 ms, launch 0.9 ms, wait+d2h 85.3 ms
+[wprog] core 58 +  611s  91.1 ms per 17-frame tile-chunk (324 calls) | 5x224x256:26ms/2 5x240x256:27ms/4 5x256x224:25ms/1 5x256x240:26ms/5 5x256x256:28ms/8 17x224x256:88ms/31 17x240x256:93ms/108 17x256x224:82ms/6 17x256x240:88ms/89 17x256x256:94ms/90
+[wsplit] core 58 +  611s per call: h2d 1.3 ms, launch 0.9 ms, wait+d2h 85.2 ms
+[wprog] core 59 +  610s  91.2 ms per 17-frame tile-chunk (323 calls) | 5x224x256:26ms/2 5x240x256:27ms/8 5x256x240:26ms/5 5x256x256:28ms/6 17x224x256:88ms/30 17x240x256:93ms/105 17x256x224:83ms/6 17x256x240:88ms/90 17x256x256:94ms/92
+[wsplit] core 59 +  610s per call: h2d 1.3 ms, launch 0.9 ms, wait+d2h 85.0 ms
+[prog] device t=   398s done=4429 tile-chunks, last 30s: 5.3 tile-chunks/s
+[bench] pure device encode (decode excluded): 408.3s wall | 14.89 video-s/s on 4 cores = 14.89 video-s/s/card | 1.225 clips/s | 47.13 tile-chunks/s | (decode of all clips took 124.7s with 8 procs)
+[bench]   per-clip latency (under full load, incl. queueing): mean 159.158s p50 155.907s p90 289.722s max 320.226s (mean clip = 12.16 video-s)
+[bench]   node EXTRAPOLATION (x16 cards, not measured): 238.3 video-s/s/node, 19.59 clips/s/node
+[wprog] core 57 +  646s  86.2 ms per 17-frame tile-chunk (200 calls) | 5x224x256:25ms/1 5x240x256:27ms/4 5x256x224:23ms/2 5x256x240:26ms/3 5x256x256:27ms/5 17x224x256:81ms/17 17x240x256:89ms/47 17x256x224:72ms/19 17x256x240:82ms/40 17x256x256:91ms/77
+[wsplit] core 57 +  646s per call: h2d 1.4 ms, launch 1.2 ms, wait+d2h 79.4 ms
+[wprog] core 56 +  640s  86.2 ms per 17-frame tile-chunk (200 calls) | 5x224x256:25ms/2 5x240x256:26ms/4 5x256x224:23ms/1 5x256x240:26ms/2 5x256x256:28ms/5 17x224x256:80ms/18 17x240x256:89ms/45 17x256x224:73ms/20 17x256x240:83ms/40 17x256x256:91ms/77
+[wsplit] core 56 +  640s per call: h2d 1.5 ms, launch 1.1 ms, wait+d2h 79.6 ms
+[wprog] core 58 +  641s  85.8 ms per 17-frame tile-chunk (202 calls) | 5x224x256:25ms/2 5x240x256:25ms/4 5x256x240:24ms/1 5x256x256:27ms/5 17x224x256:79ms/18 17x240x256:88ms/47 17x256x224:74ms/20 17x256x240:83ms/40 17x256x256:91ms/77
+[wsplit] core 58 +  641s per call: h2d 1.4 ms, launch 1.1 ms, wait+d2h 79.9 ms
+[wprog] core 59 +  640s  86.5 ms per 17-frame tile-chunk (200 calls) | 5x224x256:25ms/1 5x240x256:26ms/4 5x256x224:23ms/1 5x256x240:26ms/2 5x256x256:27ms/5 17x224x256:80ms/17 17x240x256:90ms/47 17x256x224:73ms/19 17x256x240:82ms/39 17x256x256:91ms/78
+[wsplit] core 59 +  640s per call: h2d 1.4 ms, launch 1.1 ms, wait+d2h 79.8 ms
+[prog] e2e t=    31s done=232 tile-chunks, last 30s: 7.7 tile-chunks/s
+[wprog] core 57 +  676s  76.3 ms per 17-frame tile-chunk (375 calls) | 5x224x256:24ms/6 5x240x256:24ms/2 5x256x224:23ms/4 5x256x240:24ms/5 5x256x256:25ms/6 17x224x256:74ms/101 17x240x256:79ms/119 17x256x224:71ms/52 17x256x240:75ms/35 17x256x256:80ms/68
+[wsplit] core 57 +  676s per call: h2d 1.4 ms, launch 1.2 ms, wait+d2h 70.6 ms
+[wprog] core 59 +  670s  76.3 ms per 17-frame tile-chunk (376 calls) | 5x224x256:23ms/7 5x240x256:24ms/6 5x256x224:24ms/1 5x256x240:24ms/1 5x256x256:25ms/5 17x224x256:74ms/100 17x240x256:79ms/119 17x256x224:71ms/53 17x256x240:75ms/37 17x256x256:80ms/67
+[wsplit] core 59 +  670s per call: h2d 1.4 ms, launch 1.2 ms, wait+d2h 71.0 ms
+[wprog] core 56 +  670s  76.2 ms per 17-frame tile-chunk (376 calls) | 5x224x256:23ms/4 5x240x256:24ms/9 5x256x224:23ms/4 5x256x240:24ms/2 5x256x256:25ms/5 17x224x256:74ms/101 17x240x256:79ms/118 17x256x224:71ms/52 17x256x240:75ms/38 17x256x256:80ms/67
+[wsplit] core 56 +  670s per call: h2d 1.4 ms, launch 1.2 ms, wait+d2h 70.4 ms
+[wprog] core 58 +  671s  76.1 ms per 17-frame tile-chunk (377 calls) | 5x224x256:23ms/5 5x240x256:24ms/8 5x256x224:23ms/3 5x256x240:24ms/2 5x256x256:25ms/6 17x224x256:73ms/102 17x240x256:79ms/119 17x256x224:71ms/53 17x256x240:75ms/36 17x256x256:80ms/67
+[wsplit] core 58 +  671s per call: h2d 1.4 ms, launch 1.1 ms, wait+d2h 70.4 ms
+[prog] e2e t=    61s done=594 tile-chunks, last 30s: 11.9 tile-chunks/s
+[wprog] core 57 +  706s  81.1 ms per 17-frame tile-chunk (358 calls) | 5x224x256:25ms/4 5x240x256:25ms/9 5x256x224:24ms/1 5x256x240:24ms/1 5x256x256:26ms/6 17x224x256:79ms/62 17x240x256:83ms/97 17x256x224:75ms/34 17x256x240:78ms/29 17x256x256:83ms/136
+[wsplit] core 57 +  706s per call: h2d 1.4 ms, launch 1.2 ms, wait+d2h 75.4 ms
+[wprog] core 59 +  701s  81.2 ms per 17-frame tile-chunk (356 calls) | 5x224x256:24ms/2 5x240x256:25ms/7 5x256x224:24ms/3 5x256x240:25ms/3 5x256x256:26ms/9 17x224x256:79ms/64 17x240x256:83ms/96 17x256x224:76ms/33 17x256x240:79ms/28 17x256x256:83ms/135
+[wsplit] core 59 +  701s per call: h2d 1.4 ms, launch 1.2 ms, wait+d2h 75.1 ms
+[wprog] core 56 +  700s  81.1 ms per 17-frame tile-chunk (357 calls) | 5x224x256:22ms/1 5x240x256:25ms/6 5x256x224:24ms/4 5x256x240:24ms/3 5x256x256:26ms/6 17x224x256:79ms/63 17x240x256:83ms/96 17x256x224:75ms/32 17x256x240:78ms/29 17x256x256:83ms/137
+[wsplit] core 56 +  700s per call: h2d 1.4 ms, launch 1.1 ms, wait+d2h 75.5 ms
+[wprog] core 58 +  701s  80.9 ms per 17-frame tile-chunk (359 calls) | 5x224x256:24ms/5 5x240x256:25ms/5 5x256x240:23ms/1 5x256x256:26ms/9 17x224x256:78ms/61 17x240x256:83ms/98 17x256x224:75ms/35 17x256x240:78ms/30 17x256x256:83ms/135
+[wsplit] core 58 +  701s per call: h2d 1.3 ms, launch 1.1 ms, wait+d2h 75.5 ms
+[prog] e2e t=    91s done=1370 tile-chunks, last 30s: 25.8 tile-chunks/s
+[wprog] core 57 +  736s  83.7 ms per 17-frame tile-chunk (353 calls) | 5x224x256:25ms/5 5x240x256:26ms/4 5x256x224:24ms/3 5x256x240:25ms/2 5x256x256:26ms/4 17x224x256:82ms/62 17x240x256:87ms/135 17x256x224:77ms/57 17x256x240:82ms/51 17x256x256:87ms/48
+[wsplit] core 57 +  736s per call: h2d 1.3 ms, launch 1.0 ms, wait+d2h 78.5 ms
+[wprog] core 59 +  731s  84.2 ms per 17-frame tile-chunk (349 calls) | 5x224x256:25ms/5 5x240x256:26ms/8 5x256x224:24ms/4 5x256x240:26ms/2 5x256x256:27ms/3 17x224x256:82ms/62 17x240x256:87ms/133 17x256x224:78ms/56 17x256x240:82ms/49 17x256x256:88ms/49
+[wsplit] core 59 +  731s per call: h2d 1.4 ms, launch 1.1 ms, wait+d2h 78.1 ms
+[wprog] core 56 +  730s  83.9 ms per 17-frame tile-chunk (352 calls) | 5x224x256:25ms/1 5x240x256:26ms/8 5x256x224:24ms/3 5x256x240:25ms/3 5x256x256:26ms/1 17x224x256:82ms/64 17x240x256:87ms/133 17x256x224:77ms/57 17x256x240:82ms/49 17x256x256:87ms/49
+[wsplit] core 56 +  730s per call: h2d 1.3 ms, launch 1.1 ms, wait+d2h 78.9 ms
+[wprog] core 58 +  731s  83.9 ms per 17-frame tile-chunk (352 calls) | 5x224x256:25ms/5 5x240x256:26ms/6 5x256x224:24ms/4 5x256x240:25ms/1 5x256x256:26ms/4 17x224x256:82ms/62 17x240x256:87ms/135 17x256x224:77ms/56 17x256x240:82ms/51 17x256x256:88ms/48
+[wsplit] core 58 +  731s per call: h2d 1.3 ms, launch 1.0 ms, wait+d2h 78.2 ms
+[prog] e2e t=   123s done=1636 tile-chunks, last 32s: 8.4 tile-chunks/s
+[wprog] core 57 +  766s  88.4 ms per 17-frame tile-chunk (334 calls) | 5x224x256:25ms/5 5x240x256:27ms/5 5x256x240:26ms/3 5x256x256:27ms/5 17x224x256:85ms/59 17x240x256:90ms/105 17x256x240:85ms/77 17x256x256:91ms/93
+[wsplit] core 57 +  766s per call: h2d 1.3 ms, launch 1.0 ms, wait+d2h 82.9 ms
+[wprog] core 59 +  761s  88.9 ms per 17-frame tile-chunk (332 calls) | 5x224x256:28ms/1 5x240x256:27ms/5 5x256x240:27ms/4 5x256x256:28ms/7 17x224x256:86ms/62 17x240x256:91ms/104 17x256x240:86ms/76 17x256x256:92ms/90
+[wsplit] core 59 +  761s per call: h2d 1.4 ms, launch 1.1 ms, wait+d2h 83.3 ms
+[wprog] core 56 +  761s  88.7 ms per 17-frame tile-chunk (332 calls) | 5x224x256:25ms/1 5x240x256:27ms/6 5x256x240:26ms/8 5x256x256:27ms/5 17x224x256:85ms/61 17x240x256:91ms/104 17x256x240:86ms/75 17x256x256:92ms/92
+[wsplit] core 56 +  761s per call: h2d 1.4 ms, launch 1.0 ms, wait+d2h 82.7 ms
+[wprog] core 58 +  761s  88.5 ms per 17-frame tile-chunk (332 calls) | 5x224x256:26ms/5 5x240x256:27ms/6 5x256x240:26ms/7 5x256x256:27ms/5 17x224x256:85ms/60 17x240x256:90ms/105 17x256x240:85ms/74 17x256x256:91ms/93
+[wsplit] core 58 +  761s per call: h2d 1.3 ms, launch 1.0 ms, wait+d2h 82.1 ms
+[prog] e2e t=   153s done=1988 tile-chunks, last 30s: 11.5 tile-chunks/s
+[wprog] core 57 +  796s  91.1 ms per 17-frame tile-chunk (325 calls) | 5x224x256:26ms/1 5x240x256:27ms/5 5x256x224:25ms/1 5x256x256:27ms/4 17x224x256:87ms/32 17x240x256:93ms/138 17x256x224:83ms/24 17x256x240:87ms/22 17x256x256:93ms/109
+[wsplit] core 57 +  796s per call: h2d 1.4 ms, launch 1.0 ms, wait+d2h 86.5 ms
+[wprog] core 59 +  791s  91.3 ms per 17-frame tile-chunk (322 calls) | 5x224x256:27ms/1 5x240x256:28ms/7 5x256x224:26ms/1 5x256x240:27ms/1 5x256x256:28ms/6 17x224x256:87ms/31 17x240x256:93ms/138 17x256x224:83ms/25 17x256x240:88ms/22 17x256x256:93ms/106
+[wsplit] core 59 +  791s per call: h2d 1.3 ms, launch 1.2 ms, wait+d2h 85.8 ms
+[wprog] core 56 +  791s  91.1 ms per 17-frame tile-chunk (324 calls) | 5x240x256:27ms/6 5x256x224:25ms/2 5x256x240:26ms/1 5x256x256:28ms/4 17x224x256:87ms/32 17x240x256:93ms/137 17x256x224:83ms/24 17x256x240:87ms/23 17x256x256:93ms/108
+[wsplit] core 56 +  791s per call: h2d 1.3 ms, launch 1.0 ms, wait+d2h 86.2 ms
+[wprog] core 58 +  791s  91.0 ms per 17-frame tile-chunk (323 calls) | 5x224x256:26ms/2 5x240x256:27ms/8 5x256x240:26ms/2 5x256x256:28ms/6 17x224x256:87ms/31 17x240x256:92ms/139 17x256x224:82ms/25 17x256x240:88ms/22 17x256x256:93ms/106
+[wsplit] core 58 +  791s per call: h2d 1.4 ms, launch 1.0 ms, wait+d2h 85.2 ms
+[prog] e2e t=   184s done=2620 tile-chunks, last 31s: 20.3 tile-chunks/s
+[wprog] core 57 +  827s  91.3 ms per 17-frame tile-chunk (323 calls) | 5x224x256:26ms/2 5x240x256:28ms/7 5x256x224:25ms/1 5x256x240:26ms/3 5x256x256:28ms/7 17x224x256:88ms/40 17x240x256:94ms/122 17x256x224:83ms/32 17x256x240:88ms/41 17x256x256:94ms/88
+[wsplit] core 57 +  827s per call: h2d 1.3 ms, launch 1.0 ms, wait+d2h 85.3 ms
+[wprog] core 59 +  821s  91.8 ms per 17-frame tile-chunk (321 calls) | 5x224x256:28ms/2 5x240x256:28ms/4 5x256x240:27ms/5 5x256x256:28ms/7 17x224x256:88ms/39 17x240x256:94ms/124 17x256x224:83ms/32 17x256x240:89ms/39 17x256x256:95ms/87
+[wsplit] core 59 +  821s per call: h2d 1.3 ms, launch 1.2 ms, wait+d2h 85.8 ms
+[wprog] core 58 +  821s  91.4 ms per 17-frame tile-chunk (322 calls) | 5x224x256:26ms/5 5x240x256:27ms/3 5x256x224:25ms/2 5x256x240:27ms/6 5x256x256:28ms/5 17x224x256:88ms/38 17x240x256:94ms/125 17x256x224:83ms/32 17x256x240:88ms/39 17x256x256:94ms/88
+[wsplit] core 58 +  821s per call: h2d 1.3 ms, launch 1.0 ms, wait+d2h 85.0 ms
+[wprog] core 56 +  821s  91.5 ms per 17-frame tile-chunk (323 calls) | 5x224x256:26ms/1 5x240x256:28ms/6 5x256x224:26ms/1 5x256x240:27ms/2 5x256x256:29ms/5 17x224x256:88ms/39 17x240x256:94ms/123 17x256x224:83ms/32 17x256x240:88ms/40 17x256x256:94ms/89
+[wsplit] core 56 +  821s per call: h2d 1.4 ms, launch 1.0 ms, wait+d2h 86.2 ms
+[prog] e2e t=   214s done=3129 tile-chunks, last 30s: 16.9 tile-chunks/s
+[wprog] core 57 +  857s  92.1 ms per 17-frame tile-chunk (319 calls) | 5x224x256:26ms/1 5x240x256:28ms/8 5x256x224:25ms/3 5x256x240:27ms/3 5x256x256:28ms/7 17x224x256:89ms/30 17x240x256:94ms/99 17x256x224:84ms/38 17x256x240:89ms/25 17x256x256:94ms/127
+[wsplit] core 57 +  857s per call: h2d 1.4 ms, launch 1.0 ms, wait+d2h 85.5 ms
+[wprog] core 56 +  851s  92.2 ms per 17-frame tile-chunk (319 calls) | 5x224x256:27ms/2 5x240x256:28ms/7 5x256x224:25ms/2 5x256x240:27ms/1 5x256x256:28ms/8 17x224x256:89ms/31 17x240x256:94ms/101 17x256x224:84ms/38 17x256x240:89ms/26 17x256x256:95ms/123
+[wsplit] core 56 +  851s per call: h2d 1.4 ms, launch 1.0 ms, wait+d2h 85.9 ms
+[wprog] core 58 +  851s  92.1 ms per 17-frame tile-chunk (320 calls) | 5x224x256:26ms/2 5x240x256:28ms/9 5x256x224:25ms/3 5x256x240:27ms/1 5x256x256:28ms/6 17x224x256:89ms/30 17x240x256:94ms/100 17x256x224:84ms/39 17x256x240:89ms/26 17x256x256:95ms/125
+[wsplit] core 58 +  851s per call: h2d 1.4 ms, launch 1.0 ms, wait+d2h 85.6 ms
+[wprog] core 59 +  851s  92.6 ms per 17-frame tile-chunk (317 calls) | 5x224x256:29ms/1 5x240x256:28ms/6 5x256x224:26ms/6 5x256x240:28ms/3 5x256x256:29ms/9 17x224x256:89ms/32 17x240x256:94ms/100 17x256x224:84ms/35 17x256x240:90ms/25 17x256x256:95ms/125
+[wsplit] core 59 +  851s per call: h2d 1.4 ms, launch 1.3 ms, wait+d2h 85.1 ms
+[prog] e2e t=   246s done=3519 tile-chunks, last 32s: 12.2 tile-chunks/s
+[wprog] core 57 +  887s  92.7 ms per 17-frame tile-chunk (316 calls) | 5x224x256:26ms/3 5x240x256:27ms/7 5x256x224:25ms/3 5x256x240:26ms/3 5x256x256:28ms/7 17x224x256:88ms/33 17x240x256:94ms/86 17x256x224:83ms/23 17x256x240:89ms/17 17x256x256:95ms/157
+[wsplit] core 57 +  887s per call: h2d 1.4 ms, launch 1.0 ms, wait+d2h 85.8 ms
+[wprog] core 58 +  881s  92.7 ms per 17-frame tile-chunk (318 calls) | 5x224x256:26ms/3 5x240x256:28ms/3 5x256x224:25ms/1 5x256x240:27ms/1 5x256x256:28ms/7 17x224x256:88ms/32 17x240x256:94ms/86 17x256x224:83ms/24 17x256x240:90ms/18 17x256x256:95ms/158
+[wsplit] core 58 +  881s per call: h2d 1.4 ms, launch 1.0 ms, wait+d2h 87.2 ms
+[wprog] core 56 +  881s  92.7 ms per 17-frame tile-chunk (316 calls) | 5x224x256:27ms/3 5x240x256:28ms/6 5x256x224:26ms/1 5x256x240:27ms/2 5x256x256:28ms/7 17x224x256:88ms/32 17x240x256:94ms/84 17x256x224:83ms/25 17x256x240:89ms/17 17x256x256:95ms/158
+[wsplit] core 56 +  881s per call: h2d 1.4 ms, launch 1.0 ms, wait+d2h 86.6 ms
+[wprog] core 59 +  881s  92.9 ms per 17-frame tile-chunk (317 calls) | 5x224x256:27ms/1 5x240x256:28ms/4 5x256x224:27ms/1 5x256x256:28ms/7 17x224x256:88ms/32 17x240x256:94ms/86 17x256x224:84ms/24 17x256x240:89ms/18 17x256x256:95ms/157
+[wsplit] core 59 +  881s per call: h2d 1.4 ms, launch 1.1 ms, wait+d2h 87.8 ms
+[prog] e2e t=   277s done=4125 tile-chunks, last 30s: 20.1 tile-chunks/s
+[wprog] core 57 +  917s  91.4 ms per 17-frame tile-chunk (321 calls) | 5x224x256:27ms/4 5x240x256:28ms/9 5x256x224:25ms/2 5x256x240:26ms/1 5x256x256:28ms/8 17x224x256:88ms/66 17x240x256:94ms/103 17x256x224:83ms/19 17x256x240:89ms/39 17x256x256:94ms/94
+[wsplit] core 57 +  917s per call: h2d 1.3 ms, launch 1.0 ms, wait+d2h 84.6 ms
+[wprog] core 56 +  911s  91.6 ms per 17-frame tile-chunk (321 calls) | 5x224x256:26ms/2 5x240x256:28ms/8 5x256x224:25ms/2 5x256x240:27ms/4 5x256x256:28ms/3 17x224x256:88ms/65 17x240x256:94ms/102 17x256x224:83ms/19 17x256x240:89ms/36 17x256x256:94ms/99
+[wsplit] core 56 +  911s per call: h2d 1.3 ms, launch 1.0 ms, wait+d2h 85.6 ms
+[wprog] core 58 +  911s  91.6 ms per 17-frame tile-chunk (322 calls) | 5x224x256:26ms/6 5x240x256:28ms/5 5x256x224:25ms/3 5x256x256:28ms/7 17x224x256:88ms/64 17x240x256:94ms/103 17x256x224:83ms/19 17x256x240:89ms/39 17x256x256:94ms/97
+[wsplit] core 58 +  911s per call: h2d 1.4 ms, launch 1.0 ms, wait+d2h 85.1 ms
+[wprog] core 59 +  911s  91.8 ms per 17-frame tile-chunk (320 calls) | 5x224x256:27ms/4 5x240x256:29ms/6 5x256x224:26ms/3 5x256x240:27ms/3 5x256x256:28ms/6 17x224x256:89ms/65 17x240x256:94ms/102 17x256x224:83ms/19 17x256x240:89ms/36 17x256x256:94ms/98
+[wsplit] core 59 +  911s per call: h2d 1.3 ms, launch 1.1 ms, wait+d2h 85.2 ms
+[prog] e2e t=   307s done=4646 tile-chunks, last 31s: 17.1 tile-chunks/s
+[wprog] core 56 +  941s  90.5 ms per 17-frame tile-chunk (326 calls) | 5x224x256:26ms/2 5x240x256:28ms/5 5x256x224:25ms/2 5x256x240:27ms/4 5x256x256:28ms/4 17x224x256:87ms/43 17x240x256:93ms/111 17x256x224:82ms/19 17x256x240:88ms/89 17x256x256:94ms/64
+[wsplit] core 56 +  941s per call: h2d 1.3 ms, launch 1.0 ms, wait+d2h 84.9 ms
+[wprog] core 57 +  947s  90.4 ms per 17-frame tile-chunk (325 calls) | 5x224x256:27ms/3 5x240x256:28ms/6 5x256x224:25ms/1 5x256x240:27ms/7 5x256x256:28ms/6 17x224x256:87ms/44 17x240x256:93ms/111 17x256x224:82ms/19 17x256x240:88ms/88 17x256x256:94ms/63
+[wsplit] core 57 +  947s per call: h2d 1.3 ms, launch 1.0 ms, wait+d2h 83.8 ms
+[wprog] core 58 +  941s  90.4 ms per 17-frame tile-chunk (325 calls) | 5x224x256:26ms/3 5x240x256:27ms/7 5x256x224:25ms/2 5x256x240:27ms/5 5x256x256:28ms/4 17x224x256:87ms/43 17x240x256:93ms/112 17x256x224:82ms/19 17x256x240:88ms/89 17x256x256:94ms/62
+[wsplit] core 58 +  941s per call: h2d 1.3 ms, launch 1.0 ms, wait+d2h 84.1 ms
+[wprog] core 59 +  941s  90.8 ms per 17-frame tile-chunk (326 calls) | 5x224x256:27ms/2 5x240x256:28ms/4 5x256x224:26ms/3 5x256x240:28ms/2 5x256x256:29ms/2 17x224x256:88ms/44 17x240x256:93ms/112 17x256x224:83ms/17 17x256x240:88ms/90 17x256x256:94ms/63
+[wsplit] core 59 +  941s per call: h2d 1.3 ms, launch 1.2 ms, wait+d2h 85.8 ms
+[prog] e2e t=   338s done=4897 tile-chunks, last 31s: 8.2 tile-chunks/s
+[wprog] core 56 +  971s  93.1 ms per 17-frame tile-chunk (307 calls) | 5x224x256:26ms/3 5x240x256:27ms/10 5x256x240:26ms/4 5x256x256:28ms/12 17x224x256:87ms/34 17x240x256:93ms/89 17x256x240:88ms/46 17x256x256:97ms/138
+[wsplit] core 56 +  971s per call: h2d 1.5 ms, launch 2.5 ms, wait+d2h 83.3 ms
+[wprog] core 57 +  977s  91.2 ms per 17-frame tile-chunk (313 calls) | 5x224x256:26ms/2 5x240x256:27ms/8 5x256x240:26ms/2 5x256x256:27ms/6 17x224x256:87ms/35 17x240x256:93ms/89 17x256x240:87ms/47 17x256x256:93ms/142
+[wsplit] core 57 +  977s per call: h2d 1.4 ms, launch 1.0 ms, wait+d2h 85.3 ms
+[wprog] core 58 +  971s  93.1 ms per 17-frame tile-chunk (313 calls) | 5x224x256:26ms/3 5x240x256:27ms/3 5x256x240:26ms/1 5x256x256:27ms/6 17x224x256:87ms/35 17x240x256:99ms/89 17x256x240:87ms/47 17x256x256:93ms/142
+[wsplit] core 58 +  971s per call: h2d 1.4 ms, launch 2.9 ms, wait+d2h 86.1 ms
+[wprog] core 59 +  971s  93.1 ms per 17-frame tile-chunk (311 calls) | 5x240x256:28ms/5 5x256x240:26ms/3 5x256x256:28ms/10 17x224x256:87ms/36 17x240x256:93ms/89 17x256x240:87ms/46 17x256x256:97ms/140
+[wsplit] core 59 +  971s per call: h2d 1.4 ms, launch 2.7 ms, wait+d2h 85.3 ms
+[prog] e2e t=   368s done=5353 tile-chunks, last 30s: 15.1 tile-chunks/s
+[wprog] core 56 + 1001s  89.1 ms per 17-frame tile-chunk (332 calls) | 5x224x256:26ms/2 5x240x256:27ms/2 5x256x224:25ms/2 5x256x240:26ms/5 5x256x256:27ms/3 17x224x256:87ms/74 17x240x256:92ms/67 17x256x224:82ms/16 17x256x240:87ms/95 17x256x256:93ms/80
+[wsplit] core 56 + 1001s per call: h2d 1.4 ms, launch 1.0 ms, wait+d2h 84.2 ms
+[wprog] core 57 + 1007s  89.1 ms per 17-frame tile-chunk (331 calls) | 5x224x256:26ms/5 5x240x256:27ms/5 5x256x224:25ms/1 5x256x240:26ms/4 5x256x256:28ms/6 17x224x256:87ms/74 17x240x256:92ms/66 17x256x224:82ms/16 17x256x240:87ms/95 17x256x256:93ms/80
+[wsplit] core 57 + 1007s per call: h2d 1.4 ms, launch 1.0 ms, wait+d2h 82.9 ms
+[wprog] core 58 + 1001s  89.0 ms per 17-frame tile-chunk (331 calls) | 5x224x256:26ms/3 5x240x256:27ms/6 5x256x224:25ms/3 5x256x240:26ms/3 5x256x256:27ms/6 17x224x256:87ms/74 17x240x256:92ms/66 17x256x224:82ms/15 17x256x240:87ms/96 17x256x256:92ms/80
+[wsplit] core 58 + 1001s per call: h2d 1.4 ms, launch 0.9 ms, wait+d2h 82.9 ms
+[wprog] core 59 + 1001s  89.1 ms per 17-frame tile-chunk (332 calls) | 5x224x256:26ms/2 5x240x256:27ms/3 5x256x240:26ms/6 5x256x256:28ms/5 17x224x256:87ms/74 17x240x256:92ms/67 17x256x224:82ms/17 17x256x240:87ms/94 17x256x256:93ms/80
+[wsplit] core 59 + 1001s per call: h2d 1.3 ms, launch 1.0 ms, wait+d2h 83.8 ms
+[prog] e2e t=   398s done=5483 tile-chunks, last 30s: 4.3 tile-chunks/s
+[wprog] core 56 + 1031s  90.8 ms per 17-frame tile-chunk (326 calls) | 5x224x256:26ms/1 5x240x256:27ms/3 5x256x240:27ms/5 5x256x256:27ms/4 17x224x256:88ms/48 17x240x256:93ms/87 17x256x224:82ms/15 17x256x240:88ms/80 17x256x256:94ms/96
+[wsplit] core 56 + 1031s per call: h2d 1.3 ms, launch 0.8 ms, wait+d2h 86.1 ms
+[wprog] core 57 + 1037s  90.8 ms per 17-frame tile-chunk (325 calls) | 5x224x256:26ms/3 5x240x256:27ms/5 5x256x224:25ms/1 5x256x240:26ms/5 5x256x256:27ms/4 17x224x256:88ms/49 17x240x256:93ms/84 17x256x224:82ms/15 17x256x240:88ms/81 17x256x256:93ms/96
+[wsplit] core 57 + 1037s per call: h2d 1.3 ms, launch 0.9 ms, wait+d2h 85.1 ms
+[wprog] core 58 + 1031s  90.9 ms per 17-frame tile-chunk (323 calls) | 5x224x256:26ms/2 5x240x256:27ms/8 5x256x224:25ms/2 5x256x240:26ms/5 5x256x256:28ms/7 17x224x256:88ms/48 17x240x256:93ms/82 17x256x224:83ms/14 17x256x240:88ms/82 17x256x256:93ms/97
+[wsplit] core 58 + 1031s per call: h2d 1.4 ms, launch 0.9 ms, wait+d2h 84.1 ms
+[wprog] core 59 + 1031s  90.9 ms per 17-frame tile-chunk (322 calls) | 5x224x256:26ms/4 5x240x256:27ms/8 5x256x224:25ms/1 5x256x240:26ms/3 5x256x256:28ms/9 17x224x256:88ms/49 17x240x256:93ms/83 17x256x224:83ms/14 17x256x240:88ms/81 17x256x256:94ms/95
+[wsplit] core 59 + 1031s per call: h2d 1.3 ms, launch 0.9 ms, wait+d2h 84.0 ms
+[bench] end-to-end (incl. CPU video decode): 416.4s wall | 14.61 video-s/s on 4 cores = 14.61 video-s/s/card | 1.201 clips/s | 46.21 tile-chunks/s
+[bench]   per-clip latency (under full load, incl. queueing): mean 147.249s p50 145.737s p90 260.316s max 299.800s (mean clip = 12.16 video-s)
+[bench]   node EXTRAPOLATION (x16 cards, not measured): 233.7 video-s/s/node, 19.21 clips/s/node
+[bench] per-core (core, device busy seconds over all modes, peak device memory GB): [(56, 807.3, 0.69), (57, 807.8, 0.69), (58, 808.3, 0.69), (59, 807.7, 0.69)]

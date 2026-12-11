@@ -1,0 +1,115 @@
+{
+ "args": {
+  "backend": "nki",
+  "cores": "36-39",
+  "data": "$HOME/data_240p/vae/240p",
+  "limit": 0,
+  "batch": 1,
+  "tail": 6,
+  "mode": "both",
+  "decoders": 16,
+  "seed": 0,
+  "no_tiling": true,
+  "serial": true,
+  "then_serial": true,
+  "out": "$HOME/logs/card240_fullframe.json",
+  "save_latents": "",
+  "tile_filter": "",
+  "shard": "",
+  "start_at": 0.0
+ },
+ "warmup_s": 1553.4708533287048,
+ "results": [
+  {
+   "mode": "device",
+   "t_start": 1796451762.733709,
+   "t_end": 1796452092.5255992,
+   "wall_s": 329.79189014434814,
+   "clips": 500,
+   "video_s": 6081.083333333333,
+   "tile_chunks": 8938,
+   "device_calls": 8938,
+   "video_s_per_s": 18.439153645263005,
+   "clips_per_s": 1.5161076270891702,
+   "tile_chunks_per_s": 27.10193994184601,
+   "latent_frames": 43190,
+   "decode_all_s": 73.04145741462708,
+   "serial": false,
+   "clip_latency_s": {
+    "mean": 47.52052959537506,
+    "p50": 52.01741302013397,
+    "p90": 65.68245992660522,
+    "max": 73.14846706390381,
+    "mean_clip_video_s": 12.162166666666666
+   }
+  },
+  {
+   "mode": "e2e",
+   "t_start": 1796452094.3449073,
+   "t_end": 1796452430.6946235,
+   "wall_s": 336.34971618652344,
+   "clips": 500,
+   "video_s": 6081.083333333333,
+   "tile_chunks": 8938,
+   "device_calls": 8938,
+   "video_s_per_s": 18.079644610019695,
+   "clips_per_s": 1.486548006250506,
+   "tile_chunks_per_s": 26.573532159734047,
+   "latent_frames": 43190,
+   "decode_all_s": null,
+   "serial": false,
+   "clip_latency_s": {
+    "mean": 9.460745461463928,
+    "p50": 8.181573629379272,
+    "p90": 19.052083992958075,
+    "max": 27.435204029083252,
+    "mean_clip_video_s": 12.162166666666668
+   }
+  },
+  {
+   "mode": "device",
+   "t_start": 1796452510.2228034,
+   "t_end": 1796452922.9325428,
+   "wall_s": 412.70973944664,
+   "clips": 500,
+   "video_s": 6081.083333333333,
+   "tile_chunks": 8938,
+   "device_calls": 8938,
+   "video_s_per_s": 14.734528294599569,
+   "clips_per_s": 1.211505211072553,
+   "tile_chunks_per_s": 21.65686715313296,
+   "latent_frames": 43190,
+   "decode_all_s": 79.51703929901123,
+   "serial": true,
+   "clip_latency_s": {
+    "mean": 0.7512348952293396,
+    "p50": 0.6226075887680054,
+    "p90": 1.3742467880249025,
+    "max": 2.7555928230285645,
+    "mean_clip_video_s": 12.162166666666668
+   }
+  }
+ ],
+ "per_core": [
+  [
+   36,
+   991.2,
+   0.73
+  ],
+  [
+   37,
+   986.9,
+   0.73
+  ],
+  [
+   38,
+   989.6,
+   0.73
+  ],
+  [
+   39,
+   988.4,
+   0.73
+  ]
+ ]
+}
