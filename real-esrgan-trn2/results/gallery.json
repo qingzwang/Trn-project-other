@@ -1,0 +1,222 @@
+[
+ {
+  "input": "00003.png",
+  "model": "RealESRGAN_x4plus",
+  "in_hw": [
+   256,
+   512
+  ],
+  "out_hw": [
+   1024,
+   2048
+  ],
+  "channels": 3,
+  "dtype": "uint8",
+  "seconds": 0.051,
+  "crop_lr_yx": [
+   160,
+   275,
+   96
+  ]
+ },
+ {
+  "input": "00017_gray.png",
+  "model": "RealESRGAN_x4plus",
+  "in_hw": [
+   351,
+   500
+  ],
+  "out_hw": [
+   1404,
+   2000
+  ],
+  "channels": 1,
+  "dtype": "uint8",
+  "seconds": 0.076,
+  "crop_lr_yx": [
+   4,
+   136,
+   96
+  ]
+ },
+ {
+  "input": "ADE_val_00000114.jpg",
+  "model": "RealESRGAN_x4plus",
+  "in_hw": [
+   256,
+   256
+  ],
+  "out_hw": [
+   1024,
+   1024
+  ],
+  "channels": 3,
+  "dtype": "uint8",
+  "seconds": 0.038,
+  "crop_lr_yx": [
+   65,
+   0,
+   96
+  ]
+ },
+ {
+  "input": "OST_009.png",
+  "model": "RealESRGAN_x4plus",
+  "in_hw": [
+   640,
+   448
+  ],
+  "out_hw": [
+   2560,
+   1792
+  ],
+  "channels": 3,
+  "dtype": "uint8",
+  "seconds": 0.111,
+  "crop_lr_yx": [
+   433,
+   334,
+   96
+  ]
+ },
+ {
+  "input": "wolf_gray.jpg",
+  "model": "RealESRGAN_x4plus",
+  "in_hw": [
+   236,
+   236
+  ],
+  "out_hw": [
+   944,
+   944
+  ],
+  "channels": 1,
+  "dtype": "uint8",
+  "seconds": 0.037,
+  "crop_lr_yx": [
+   32,
+   69,
+   96
+  ]
+ },
+ {
+  "input": "children-alpha.png",
+  "model": "RealESRGAN_x4plus",
+  "in_hw": [
+   350,
+   566
+  ],
+  "out_hw": [
+   1400,
+   2264
+  ],
+  "channels": 4,
+  "dtype": "uint8",
+  "seconds": 0.094,
+  "crop_lr_yx": [
+   60,
+   216,
+   96
+  ]
+ },
+ {
+  "input": "tree_alpha_16bit.png",
+  "model": "RealESRGAN_x4plus",
+  "in_hw": [
+   256,
+   342
+  ],
+  "out_hw": [
+   1024,
+   1368
+  ],
+  "channels": 4,
+  "dtype": "uint16",
+  "seconds": 0.049,
+  "crop_lr_yx": [
+   88,
+   199,
+   96
+  ]
+ },
+ {
+  "input": "0014.jpg",
+  "model": "RealESRGAN_x4plus",
+  "in_hw": [
+   179,
+   179
+  ],
+  "out_hw": [
+   716,
+   716
+  ],
+  "channels": 3,
+  "dtype": "uint8",
+  "seconds": 0.037,
+  "crop_lr_yx": [
+   24,
+   42,
+   96
+  ]
+ },
+ {
+  "input": "0030.jpg",
+  "model": "RealESRGAN_x4plus",
+  "in_hw": [
+   220,
+   220
+  ],
+  "out_hw": [
+   880,
+   880
+  ],
+  "channels": 3,
+  "dtype": "uint8",
+  "seconds": 0.036,
+  "crop_lr_yx": [
+   20,
+   70,
+   96
+  ]
+ },
+ {
+  "input": "0014.jpg",
+  "model": "RealESRGAN_x4plus_anime_6B",
+  "in_hw": [
+   179,
+   179
+  ],
+  "out_hw": [
+   716,
+   716
+  ],
+  "channels": 3,
+  "dtype": "uint8",
+  "seconds": 0.017,
+  "crop_lr_yx": [
+   24,
+   42,
+   96
+  ]
+ },
+ {
+  "input": "0030.jpg",
+  "model": "RealESRGAN_x4plus_anime_6B",
+  "in_hw": [
+   220,
+   220
+  ],
+  "out_hw": [
+   880,
+   880
+  ],
+  "channels": 3,
+  "dtype": "uint8",
+  "seconds": 0.017,
+  "crop_lr_yx": [
+   20,
+   70,
+   96
+  ]
+ }
+]

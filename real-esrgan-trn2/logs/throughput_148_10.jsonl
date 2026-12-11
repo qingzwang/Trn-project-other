@@ -1,0 +1,1 @@
+{"model": "RealESRGAN_x4plus", "tile": 148, "pad": 10, "batch": 1, "dtype": "fp16", "nki": true, "cores": 8, "tiles_per_s_device": 206.1, "tiles_per_s_e2e": 166.1, "images_per_s_1stream": 2.352, "latency_s_1stream_p50_p99_max": [0.418, 0.5, 0.514], "images_per_s_2stream": 2.659, "latency_s_2stream_p50_p99_max": [0.758, 0.829, 0.854]}

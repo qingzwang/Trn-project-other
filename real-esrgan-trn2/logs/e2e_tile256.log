@@ -1,0 +1,74 @@
+warmup (compile or NEFF-cache load + first run on 8 cores): 152.7s
+W1208 16:19:23.729000 35520 torch/_dynamo/convert_frame.py:2008] [0/8] torch._dynamo hit config.recompile_limit (8)
+W1208 16:19:23.729000 35520 torch/_dynamo/convert_frame.py:2008] [0/8]    function: 'forward' (~/real-esrgan/scripts/../real_esrgan_neuron/upscaler.py:46)
+W1208 16:19:23.729000 35520 torch/_dynamo/convert_frame.py:2008] [0/8]    last reason: 0/0: Unexpected recompilation: runtime guards failed even though they passed during recompilation-reason analysis. Please open an issue with a minimal repro: https://github.com/pytorch/pytorch
+W1208 16:19:23.729000 35520 torch/_dynamo/convert_frame.py:2008] [0/8] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+W1208 16:19:23.729000 35520 torch/_dynamo/convert_frame.py:2008] [0/8] To diagnose recompilation issues, see https://docs.pytorch.org/docs/main/user_guide/torch_compiler/compile/programming_model.recompilation.html
+Traceback (most recent call last):
+  File "/opt/aws_neuronx_venv_torch_neuronx_2_14_3_1/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py", line 2038, in _compile
+    raise_unimplemented_cache_limit_exceeded()
+  File "/opt/aws_neuronx_venv_torch_neuronx_2_14_3_1/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py", line 2022, in raise_unimplemented_cache_limit_exceeded
+    unimplemented(
+  File "/opt/aws_neuronx_venv_torch_neuronx_2_14_3_1/lib/python3.12/site-packages/torch/_dynamo/exc.py", line 775, in unimplemented
+    raise Unsupported(msg, gb_type, skip_frame)
+torch._dynamo.exc.Unsupported: Dynamo recompile limit exceeded
+  Explanation: Dynamo attempted to recompile the code object too many times, exceeding the recompile_limit cache size limit (currently set to 8). Excessive recompilations can degrade performance due to the compilation overhead of each recompilation.
+  Hint: To monitor recompilations, enable TORCH_LOGS=recompiles. If recompilations are expected, consider increasing torch._dynamo.config.recompile_limit to an appropriate value.
+  Hint: See https://docs.pytorch.org/docs/main/user_guide/torch_compiler/compile/programming_model.recompilation.html for tips on dealing with recompilations.
+
+  Developer debug context: Limit type: recompile_limit
+
+ For more details about this graph break, please visit: https://meta-pytorch.github.io/compile-graph-break-site/gb/gb0039.html
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "~/real-esrgan/scripts/bench.py", line 57, in <module>
+    out = up.upscale_bgr(img)
+          ^^^^^^^^^^^^^^^^^^^
+  File "~/real-esrgan/scripts/../real_esrgan_neuron/upscaler.py", line 167, in upscale_bgr
+    sr = self.upscale_rgb(np.ascontiguousarray(rgb))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/real-esrgan/scripts/../real_esrgan_neuron/upscaler.py", line 147, in upscale_rgb
+    f.result()
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/real-esrgan/scripts/../real_esrgan_neuron/upscaler.py", line 142, in worker
+    res = self._run(i, buf)
+          ^^^^^^^^^^^^^^^^^
+  File "~/real-esrgan/scripts/../real_esrgan_neuron/upscaler.py", line 111, in _run
+    y = self._graphs[i](xd).cpu()
+        ^^^^^^^^^^^^^^^^^^^
+  File "/opt/aws_neuronx_venv_torch_neuronx_2_14_3_1/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 563, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/aws_neuronx_venv_torch_neuronx_2_14_3_1/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/aws_neuronx_venv_torch_neuronx_2_14_3_1/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/aws_neuronx_venv_torch_neuronx_2_14_3_1/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 1261, in compile_wrapper
+    result = fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/opt/aws_neuronx_venv_torch_neuronx_2_14_3_1/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/aws_neuronx_venv_torch_neuronx_2_14_3_1/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/aws_neuronx_venv_torch_neuronx_2_14_3_1/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py", line 2649, in __call__
+    result = self._torchdynamo_orig_backend(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/aws_neuronx_venv_torch_neuronx_2_14_3_1/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py", line 778, in __call__
+    result = _compile(
+             ^^^^^^^^^
+  File "/opt/aws_neuronx_venv_torch_neuronx_2_14_3_1/lib/python3.12/site-packages/torch/_dynamo/convert_frame.py", line 2045, in _compile
+    raise FailOnRecompileLimitHit(
+torch._dynamo.exc.FailOnRecompileLimitHit: Hard failure due to fullgraph=True

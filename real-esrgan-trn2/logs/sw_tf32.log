@@ -1,0 +1,43 @@
+[W1209 00:04:49.655220930 NeuronLogging.h:103] Warning: [Neuron] [ERROR] [torch_neuronx/csrc/core/compilation/CompilationCache.cpp:1301] Compilation error CompilationCacheKey= {key=64b4794f18bf7049e2396f544c0898919876be8b8da461a0b8e415b5ee73f0c8|cc=5e5fcc5455f43578, platform=trn2, lnc=1, compiler_args=--model-type transformer --auto-cast=none --model-type=unet-inference -O2 --auto-cast=matmult --auto-cast-type=tf32, optimization_level=-O2, source=TORCH_COMPILE, persistent_key=5a2d6b295361e9a9fe56953c448a6d12} error= Command failed (neuronx-cc compilation, compile worker) with exit code 70: 2026-12-09T00:04:48Z Sequential[body][0]/RRDB[0][0]/ResidualDenseBlock[rdb1][0]/Conv2d[conv1][0]_convolution.736 [INTERNAL_ERROR] [NCC_IBCG901] BIRCodeGenLoop assertion error: neuronxcc/starfish/penguin/targets/codegen/BirCodeGenLoop.py:910: - Please open a support ticket at https://github.com/aws-neuron/aws-neuron-sdk/issues/new. You may also be able to obtain more information using the 'XLA_IR_DEBUG' and 'XLA_HLO_DEBUG' environment variables.
+  (function log)
+Traceback (most recent call last):
+  File "~/real-esrgan/scripts/probe.py", line 36, in <module>
+    torch.neuron.synchronize()
+  File "/source-repos/aws_neuronx_venv_torch_neuronx_2_14_3_1/torch-neuronx/torch_neuronx/neuron.py", line 478, in synchronize
+    torch_neuronx.synchronize(device)
+  File "/source-repos/aws_neuronx_venv_torch_neuronx_2_14_3_1/torch-neuronx/torch_neuronx/__init__.py", line 732, in synchronize
+    _C._neuron_synchronize(device_index)
+  File "/opt/aws_neuronx_venv_torch_neuronx_2_14_3_1/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 1548, in _fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+RuntimeError: Compilation error occurred on Neuron for operation=model_default;
+error message="COMPILATION FAILED: Compilation failed for cache key '64b4794f18bf7049e2396f544c0898919876be8b8da461a0b8e415b5ee73f0c8|cc=5e5fcc5455f43578': Command failed (neuronx-cc compilation, compile worker) with exit code 70: 2026-12-09T00:04:48Z Sequential[body][0]/RRDB[0][0]/ResidualDenseBlock[rdb1][0]/Conv2d[conv1][0]_convolution.736 [INTERNAL_ERROR] [NCC_IBCG901] BIRCodeGenLoop assertion error: neuronxcc/starfish/penguin/targets/codegen/BirCodeGenLoop.py:910: - Please open a support ticket at https://github.com/aws-neuron/aws-neuron-sdk/issues/new. You may also be able to obtain more information using the 'XLA_IR_DEBUG' and 'XLA_HLO_DEBUG' environment variables."
+neff cache key=64b4794f18bf7049e2396f544c0898919876be8b8da461a0b8e415b5ee73f0c8|cc=5e5fcc5455f43578
+Note: Neuron errors are reported asynchronously. The Python traceback shows where the
+error was detected (synchronization point), not necessarily where the failing operation
+was dispatched. For synchronous error reporting, set NEURON_LAUNCH_BLOCKING=1.
+Exception ignored in atexit callback: <function dump_compile_times at 0x77dbd866cc20>
+Traceback (most recent call last):
+  File "/opt/aws_neuronx_venv_torch_neuronx_2_14_3_1/lib/python3.12/site-packages/torch/_dynamo/utils.py", line 925, in dump_compile_times
+    log.info(compile_times(repr="str", aggregate=True))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/aws_neuronx_venv_torch_neuronx_2_14_3_1/lib/python3.12/site-packages/torch/_dynamo/utils.py", line 907, in compile_times
+    (k, fmt_fn(compilation_time_metrics[k], item_fn=lambda x: f"{x:.4f}"))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/aws_neuronx_venv_torch_neuronx_2_14_3_1/lib/python3.12/site-packages/torch/_dynamo/utils.py", line 902, in fmt_fn
+    return item_fn(sum(values))
+                   ^^^^^^^^^^^
+  File "/source-repos/aws_neuronx_venv_torch_neuronx_2_14_3_1/torch-neuronx/torch_neuronx/neuron_dynamo_backend/metrics.py", line 72, in __iter__
+    self._ensure_resolved()
+  File "/source-repos/aws_neuronx_venv_torch_neuronx_2_14_3_1/torch-neuronx/torch_neuronx/neuron_dynamo_backend/metrics.py", line 68, in _ensure_resolved
+    self.extend(self._resolver())
+                ^^^^^^^^^^^^^^^^
+  File "/source-repos/aws_neuronx_venv_torch_neuronx_2_14_3_1/torch-neuronx/torch_neuronx/neuron_dynamo_backend/metrics.py", line 290, in _resolve_compile_timing
+    torch_neuronx._synchronize_streams()
+  File "/source-repos/aws_neuronx_venv_torch_neuronx_2_14_3_1/torch-neuronx/torch_neuronx/__init__.py", line 744, in _synchronize_streams
+    _C._neuron_synchronize(device_index, wait_off_stream=False)
+  File "/opt/aws_neuronx_venv_torch_neuronx_2_14_3_1/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 1548, in _fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+RuntimeError: Compilation failed for cache key '64b4794f18bf7049e2396f544c0898919876be8b8da461a0b8e415b5ee73f0c8|cc=5e5fcc5455f43578': Command failed (neuronx-cc compilation, compile worker) with exit code 70: 2026-12-09T00:04:48Z Sequential[body][0]/RRDB[0][0]/ResidualDenseBlock[rdb1][0]/Conv2d[conv1][0]_convolution.736 [INTERNAL_ERROR] [NCC_IBCG901] BIRCodeGenLoop assertion error: neuronxcc/starfish/penguin/targets/codegen/BirCodeGenLoop.py:910: - Please open a support ticket at https://github.com/aws-neuron/aws-neuron-sdk/issues/new. You may also be able to obtain more information using the 'XLA_IR_DEBUG' and 'XLA_HLO_DEBUG' environment variables.
+

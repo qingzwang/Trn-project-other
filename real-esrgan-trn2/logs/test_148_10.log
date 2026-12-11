@@ -1,0 +1,5 @@
+RealESRGAN_x4plus torch.float16 nki=True: PSNR=60.99dB mean=0.051 max=4 p99.9=1.0
+RealESRGAN_x2plus torch.float16 nki=True: PSNR=61.37dB mean=0.047 max=2 p99.9=1.0
+RealESRGAN_x4plus_anime_6B torch.float16 nki=True: PSNR=60.57dB mean=0.053 max=10 p99.9=2.0
+realesr-general-x4v3 torch.float16 nki=False: PSNR=61.33dB mean=0.048 max=2 p99.9=1.0
+27 passed, 2 warnings in 147.66s (0:02:27)

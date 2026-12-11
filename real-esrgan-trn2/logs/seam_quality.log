@@ -1,0 +1,12 @@
+  seam jump tiled 25.14 vs untiled same lines 23.70; non-seam lines tiled 21.22 untiled 21.32
+window 128/pad 8 (stride 112): PSNR 28.7 dB  mean 4.920  p99.9 77  max 193  >=3 levels 46.15%  >=10 14.994%
+  seam jump tiled 21.92 vs untiled same lines 22.23; non-seam lines tiled 21.22 untiled 21.34
+window 148/pad 10 (stride 128): PSNR 31.2 dB  mean 3.387  p99.9 61  max 194  >=3 levels 34.29%  >=10 9.370%
+  seam jump tiled 22.33 vs untiled same lines 22.23; non-seam lines tiled 21.20 untiled 21.34
+window 144/pad 8 (stride 128): PSNR 30.8 dB  mean 3.619  p99.9 63  max 185  >=3 levels 35.89%  >=10 10.266%
+  seam jump tiled 21.50 vs untiled same lines 22.23; non-seam lines tiled 21.32 untiled 21.34
+window 160/pad 16 (stride 128): PSNR 33.0 dB  mean 2.798  p99.9 48  max 155  >=3 levels 30.87%  >=10 6.912%
+  seam jump tiled 17.08 vs untiled same lines 17.13; non-seam lines tiled 21.63 untiled 21.36
+window 192/pad 16 (stride 160): PSNR 33.6 dB  mean 2.746  p99.9 43  max 148  >=3 levels 31.48%  >=10 6.527%
+  seam jump tiled 21.44 vs untiled same lines 21.52; non-seam lines tiled 21.44 untiled 21.34
+window 232/pad 20 (stride 192): PSNR 34.6 dB  mean 2.370  p99.9 39  max 144  >=3 levels 28.28%  >=10 5.221%

@@ -1,0 +1,5 @@
+RESULT crop_nki  RealESRGAN_x4plus tile=160/16 fp16:  28.59 ms/window (first call 57s) | vs CPU fp32: PSNR 62.2 dB, mean 0.039, max 1
+RESULT crop_sub  RealESRGAN_x4plus tile=160/16 fp16:  33.60 ms/window (first call 63s) | vs CPU fp32: PSNR 62.4 dB, mean 0.037, max 1
+RESULT full      RealESRGAN_x4plus tile=160/16 fp16:  38.02 ms/window (first call 61s) | vs CPU fp32: PSNR 62.7 dB, mean 0.035, max 1
+RESULT trunk     RealESRGAN_x4plus tile=160/16 fp16:  27.40 ms/window (first call 1s)
+RESULT crop_nki  RealESRGAN_x4plus tile=148/10 fp16:  24.97 ms/window (first call 47s) | vs CPU fp32: PSNR 62.2 dB, mean 0.039, max 1

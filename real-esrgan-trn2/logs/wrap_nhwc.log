@@ -1,0 +1,1 @@
+RESULT variant=nhwc_in+u8in+nhwc_out b=2 cc=None: compile 175s, 172.0 ms/call, 86.00 ms/tile

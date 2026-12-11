@@ -1,0 +1,6 @@
+warmup (compile or NEFF-cache load + first run on 8 cores): 48.7s
+{"model": "RealESRGAN_x4plus", "dtype": "bf16", "u8_out": false, "wpc": 2, "lnc": "1", "tile": 160, "pad": 16, "batch": 1, "cores": 8, "cc_args": "auto", "in_hw": [179, 179], "out_hw": [716, 716], "tiles": 4, "warmup_s": 48.7, "median_s": 0.0974, "times_s": [0.0974], "ms_per_tile": 24.34, "in_mpx_per_s": 0.329}
+wrote ~/real-esrgan/results/0014_x4.png (716, 716, 3)
+warmup (compile or NEFF-cache load + first run on 8 cores): 47.8s
+{"model": "RealESRGAN_x4plus", "dtype": "bf16", "u8_out": false, "wpc": 2, "lnc": "1", "tile": 160, "pad": 16, "batch": 1, "cores": 8, "cc_args": "auto", "in_hw": [350, 566], "out_hw": [1400, 2264], "tiles": 15, "warmup_s": 47.8, "median_s": 0.2269, "times_s": [0.2269], "ms_per_tile": 15.13, "in_mpx_per_s": 0.873}
+wrote ~/real-esrgan/results/children-alpha_x4.png (1400, 2264, 4)

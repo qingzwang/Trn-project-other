@@ -1,0 +1,6 @@
+/source-repos/aws_neuronx_venv_torch_neuronx_2_14_3_1/torch-neuronx/torch_neuronx/nki_kernel.py:176: UserWarning: NKI_ENABLE_TRACE_CACHE=1: the NKI kernel compile cache is persisted across processes. The caching process may not capture all kernel environment dependencies or non-argument values and can yield stale cache hits; see the torch-neuronx environment variables documentation for details. Set NKI_ENABLE_TRACE_CACHE=0 to disable.
+  _warn_trace_cache_once()
+first call (compile): 4.4s
+NKI RRDB B=1 128x128: 1.022 ms/call -> x69/3 RDBs = body 23.5 ms/call (23.5 ms per image)
+  NKI  vs fp32: max 4.67e-03 rel, mean 3.54e-03 rel
+  bf16 vs fp32 (CPU reference): max 4.69e-03, mean 3.96e-03

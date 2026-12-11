@@ -1,0 +1,2 @@
+warmup (compile or NEFF-cache load + first run on 8 cores): 22.6s
+{"model": "realesr-general-x4v3", "nki": false, "dtype": "fp16", "u8_out": false, "wpc": 2, "lnc": "1", "tile": 160, "pad": 16, "batch": 1, "cores": 8, "cc_args": "auto", "in_hw": [1024, 1024], "out_hw": [4096, 4096], "tiles": 64, "warmup_s": 22.6, "median_s": 0.1927, "times_s": [0.9153, 0.1827, 0.8918, 0.1799, 0.1927], "ms_per_tile": 3.01, "in_mpx_per_s": 5.442}

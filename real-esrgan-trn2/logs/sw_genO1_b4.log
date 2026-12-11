@@ -1,0 +1,2 @@
+first call (compile+run): 72.1s
+RealESRGAN_x4plus tile=128 b=4 bf16: 321.57 ms/call, 80.39 ms/tile, 0.204 input MPx/s | max_err=0.0160 mean_err=0.00130 (x255: max 4.1)

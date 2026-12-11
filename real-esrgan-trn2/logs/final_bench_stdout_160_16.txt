@@ -1,0 +1,10 @@
+RealESRGAN_x4plus            fp16 nki=True  in=[1024, 1024] tile=160/16 windows=64: 0.362 s/img  2.894 in-MPx/s  warmup 55.1 s
+RealESRGAN_x2plus            fp16 nki=True  in=[1024, 1024] tile=160/16 windows=64: 0.106 s/img  9.878 in-MPx/s  warmup 22.4 s
+RealESRGAN_x4plus_anime_6B   fp16 nki=True  in=[1024, 1024] tile=160/16 windows=64: 0.174 s/img  6.018 in-MPx/s  warmup 19.8 s
+realesr-general-x4v3         fp16 nki=False in=[1024, 1024] tile=160/16 windows=64: 0.177 s/img  5.916 in-MPx/s  warmup 21.2 s
+realesr-animevideov3         fp16 nki=False in=[1024, 1024] tile=160/16 windows=64: 0.158 s/img  6.631 in-MPx/s  warmup 13.3 s
+RealESRGAN_x4plus            fp16 nki=False in=[1024, 1024] tile=160/16 windows=64: 0.769 s/img  1.364 in-MPx/s  warmup 164.1 s
+RealESRGAN_x2plus            fp16 nki=False in=[1024, 1024] tile=160/16 windows=64: 0.215 s/img  4.882 in-MPx/s  warmup 267.8 s
+RealESRGAN_x4plus_anime_6B   fp16 nki=False in=[1024, 1024] tile=160/16 windows=64: 0.307 s/img  3.416 in-MPx/s  warmup 96.2 s
+RealESRGAN_x4plus            bf16 nki=True  in=[1024, 1024] tile=160/16 windows=64: 0.360 s/img  2.915 in-MPx/s  warmup 59.0 s
+RealESRGAN_x4plus            fp16 nki=True  in=[2048, 2048] tile=160/16 windows=256: 1.478 s/img  2.838 in-MPx/s  warmup 7.3 s

@@ -1,0 +1,2 @@
+warmup (compile or NEFF-cache load + first run on 8 cores): 13.7s
+{"model": "realesr-animevideov3", "nki": false, "dtype": "fp16", "u8_out": false, "wpc": 2, "lnc": "1", "tile": 160, "pad": 16, "batch": 1, "cores": 8, "cc_args": "auto", "in_hw": [1024, 1024], "out_hw": [4096, 4096], "tiles": 64, "warmup_s": 13.7, "median_s": 0.1587, "times_s": [0.1759, 0.1591, 0.1587, 0.1566, 0.1583], "ms_per_tile": 2.48, "in_mpx_per_s": 6.608}

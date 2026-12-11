@@ -1,0 +1,15 @@
+/source-repos/aws_neuronx_venv_torch_neuronx_2_14_3_1/torch-neuronx/torch_neuronx/nki_kernel.py:176: UserWarning: NKI_ENABLE_TRACE_CACHE=1: the NKI kernel compile cache is persisted across processes. The caching process may not capture all kernel environment dependencies or non-argument values and can yield stale cache hits; see the torch-neuronx environment variables documentation for details. Set NKI_ENABLE_TRACE_CACHE=0 to disable.
+  _warn_trace_cache_once()
+RealESRGAN_x4plus: warmup 7.2s
+00003.png                RealESRGAN_x4plus            (256, 512, 3) -> (1024, 2048, 3)  0.051s
+00017_gray.png           RealESRGAN_x4plus            (351, 500) -> (1404, 2000)  0.076s
+ADE_val_00000114.jpg     RealESRGAN_x4plus            (256, 256, 3) -> (1024, 1024, 3)  0.038s
+OST_009.png              RealESRGAN_x4plus            (640, 448, 3) -> (2560, 1792, 3)  0.111s
+wolf_gray.jpg            RealESRGAN_x4plus            (236, 236) -> (944, 944)  0.037s
+children-alpha.png       RealESRGAN_x4plus            (350, 566, 4) -> (1400, 2264, 4)  0.094s
+tree_alpha_16bit.png     RealESRGAN_x4plus            (256, 342, 4) -> (1024, 1368, 4)  0.049s
+0014.jpg                 RealESRGAN_x4plus            (179, 179, 3) -> (716, 716, 3)  0.037s
+0030.jpg                 RealESRGAN_x4plus            (220, 220, 3) -> (880, 880, 3)  0.036s
+RealESRGAN_x4plus_anime_6B: warmup 2.4s
+0014.jpg                 RealESRGAN_x4plus_anime_6B   (179, 179, 3) -> (716, 716, 3)  0.017s
+0030.jpg                 RealESRGAN_x4plus_anime_6B   (220, 220, 3) -> (880, 880, 3)  0.017s

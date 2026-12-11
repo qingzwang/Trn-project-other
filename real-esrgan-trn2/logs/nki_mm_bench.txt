@@ -1,0 +1,12 @@
+RESULT bf16_128x128          :    190.8 ns/group (1 mm),   87.9 TFLOPS,   190.8 ns/mm
+RESULT fp32_128x128          :    929.5 ns/group (1 mm),   18.0 TFLOPS,   929.5 ns/mm
+RESULT tf32_128x128          : FAILED RuntimeError: [NkiDispatch] Python lower_func failed for cache_key=nki_call:85:(('K', 128), ('M', 128), ('positions', ((0, 0),)), ('reps', 100), ('tf32', True)):g1|[128,128]:Float:S(C)|[128,512]:Float:S(C): RuntimeError: Generated MLIR failed verification
+RESULT bf16_K128_M32_1       :    196.3 ns/group (1 mm),   21.4 TFLOPS,   196.3 ns/mm
+RESULT bf16_K128_M32_col4    :   2599.0 ns/group (4 mm),    6.5 TFLOPS,   649.7 ns/mm
+RESULT bf16_K32_M32_diag4    :   2564.2 ns/group (4 mm),    1.6 TFLOPS,   641.1 ns/mm
+RESULT bf16_K32_M32_all16    :  10309.9 ns/group (16 mm),    1.6 TFLOPS,   644.4 ns/mm
+RESULT bf16_K64_M32_x8       :   5185.3 ns/group (8 mm),    3.2 TFLOPS,   648.2 ns/mm
+RESULT tf32copy_128x128      : FAILED RuntimeError: [NkiDispatch] Python lower_func failed for cache_key=nki_call:85:(('K', 128), ('M', 128), ('positions', ((0, 0),)), ('reps', 100), ('sep_banks', False), ('tf32', 2)):g1|[128,128]:Float:S(C)|[128,512]:Float:S(C): RuntimeError: Generated MLIR failed verification
+RESULT tf32dma_128x128       : FAILED RuntimeError: [NkiDispatch] Python lower_func failed for cache_key=nki_call:85:(('K', 128), ('M', 128), ('positions', ((0, 0),)), ('reps', 100), ('sep_banks', False), ('tf32', 3)):g1|[128,128]:Float:S(C)|[128,512]:Float:S(C): RuntimeError: Generated MLIR failed verification
+RESULT bf16_K128_M32_col4_sep: FAILED RuntimeError: Compilation error occurred on Neuron for operation=nki_kernel_global;
+RESULT bf16_K32_M32_diag4_sep: FAILED RuntimeError: Compilation error occurred on Neuron for operation=nki_kernel_global;

@@ -1,0 +1,6 @@
+/source-repos/aws_neuronx_venv_torch_neuronx_2_14_3_1/torch-neuronx/torch_neuronx/nki_kernel.py:176: UserWarning: NKI_ENABLE_TRACE_CACHE=1: the NKI kernel compile cache is persisted across processes. The caching process may not capture all kernel environment dependencies or non-argument values and can yield stale cache hits; see the torch-neuronx environment variables documentation for details. Set NKI_ENABLE_TRACE_CACHE=0 to disable.
+  _warn_trace_cache_once()
+tiles/s device-only 160.2  e2e 132.2
+1024^2 images/s with 1 stream(s): 1.841  (221 images, latency p50 0.534 p99 0.678 max 0.684 s)
+1024^2 images/s with 2 stream(s): 2.108  (1266 images, latency p50 0.957 p99 1.109 max 1.204 s)
+{"model": "RealESRGAN_x4plus", "tile": 160, "pad": 16, "batch": 2, "dtype": "fp16", "nki": true, "cores": 8, "tiles_per_s_device": 160.2, "tiles_per_s_e2e": 132.2, "images_per_s_1stream": 1.841, "latency_s_1stream_p50_p99_max": [0.534, 0.678, 0.684], "images_per_s_2stream": 2.108, "latency_s_2stream_p50_p99_max": [0.957, 1.109, 1.204]}

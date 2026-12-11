@@ -1,0 +1,1 @@
+RESULT variant=u8in+crop+u8out b=2 cc=None: compile 153s, 60.1 ms/call, 30.03 ms/tile

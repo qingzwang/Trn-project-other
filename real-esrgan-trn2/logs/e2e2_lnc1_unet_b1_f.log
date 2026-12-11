@@ -1,0 +1,2 @@
+warmup (compile or NEFF-cache load + first run on 8 cores): 141.0s
+{"model": "RealESRGAN_x4plus", "dtype": "bf16", "u8_out": false, "lnc": "1", "tile": 128, "pad": 8, "batch": 1, "cores": 8, "cc_args": "--model-type=unet-inference -O2", "in_hw": [1024, 1024], "out_hw": [4096, 4096], "tiles": 100, "warmup_s": 141.0, "median_s": 0.7595, "times_s": [0.7598, 0.7672, 0.7576, 0.7555, 0.7595], "ms_per_tile": 7.59, "in_mpx_per_s": 1.381}
